@@ -177,8 +177,8 @@ try{const o=JSON.parse(localStorage.getItem('lc-comm')||'{}');if(o.c1!=null&&o.c
 const save=()=>{try{localStorage.setItem('lc-comm',JSON.stringify(st))}catch(e){}};
 const num=(v,max)=>Math.max(0,Math.min(max,Math.round(+v||0)));
 
-function rowHTML(p,cur,Q){const c=Q*p,pp=Math.pow(p,EXP);const cls=(Math.abs(p-1)<1e-9?'q ':'')+(cur?'me':'');
-return `<tr class="${cls}"><td>${Math.round(p*100)}%</td><td>${+c.toFixed(1)}</td><td>${Math.round(pp*100)}%</td><td>${money(TGT*pp)}</td></tr>`}
+function rowHTML(p,cur,Q){const c=Math.ceil(Q*p-1e-9),pp=pay(c/Q);const cls=(Math.abs(p-1)<1e-9?'q ':'')+(cur?'me':'');
+return `<tr class="${cls}"><td>${Math.round(p*100)}%</td><td>${c}</td><td>${Math.round(pp*100)}%</td><td>${money(TGT*pp)}</td></tr>`}
 function tables(att,Q){const near=Math.round(att*20)/20;
 const lo=[],hi=[];for(let i=10;i<=30;i++){const p=i/20;(p<=1?lo:hi).push(rowHTML(p,Math.abs(p-near)<1e-9,Q))}
 $('tlo').innerHTML=lo.join('');$('thi').innerHTML=hi.join('')}
