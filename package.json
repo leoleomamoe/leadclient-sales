@@ -1,0 +1,8 @@
+{
+  "name": "leadclient-sales",
+  "private": true,
+  "description": "Static LeadClient Inside Sales Hub. GitHub Pages can still serve the repository root.",
+  "scripts": {
+    "start": "python3 -m http.server 8000 --bind 127.0.0.1"
+  }
+}
