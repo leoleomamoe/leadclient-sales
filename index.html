@@ -15,51 +15,44 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;900&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#FAFAF7,#0F1A1C);--card:light-dark(#FFFFFF,#152225);--ink:light-dark(#152225,#ECEFEA);--muted:light-dark(rgba(21,34,37,.72),rgba(236,239,234,.72));--line:light-dark(rgba(21,34,37,.11),rgba(236,239,234,.14));--teal:light-dark(#35666D,#7FB3B9);--deep:light-dark(#274F55,#9CC9CE);--gold:#CBA95E;--shadow:light-dark(rgba(21,34,37,.28),rgba(0,0,0,.6));--soft:light-dark(rgba(21,34,37,.05),rgba(236,239,234,.08))}
+:root{color-scheme:light dark;--bg:light-dark(#FAFAF7,#0F1A1C);--card:light-dark(#FFFFFF,#152225);--ink:light-dark(#152225,#ECEFEA);--muted:light-dark(rgba(21,34,37,.72),rgba(236,239,234,.72));--line:light-dark(rgba(21,34,37,.11),rgba(236,239,234,.14));--teal:light-dark(#35666D,#7FB3B9);--deep:light-dark(#274F55,#9CC9CE);--gold:#CBA95E;--brass:light-dark(#8A6D2F,#D9BC78);--shadow:light-dark(rgba(21,34,37,.28),rgba(0,0,0,.6));--soft:light-dark(rgba(21,34,37,.05),rgba(236,239,234,.08));--sidebar:292px}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:'Schibsted Grotesk',sans-serif;margin:0}
-.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
 .mono{font-family:'IBM Plex Mono',monospace}
-header{border-bottom:1px solid var(--line);position:sticky;top:0;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);z-index:8}
-header .wrap{display:flex;align-items:center;justify-content:space-between;min-height:68px;gap:16px}
-header img{height:26px;width:auto;display:block}
-:root[data-theme=dark] header img{filter:brightness(1.9) saturate(.8)}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]) header img{filter:brightness(1.9) saturate(.8)}}
-.header-actions{display:flex;align-items:center;gap:10px}
-.theme-toggle{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:7px 12px;font:600 12px Inter,sans-serif;cursor:pointer}
-.top{padding:44px 0 16px}
-.pill{display:inline-block;font-size:12px;letter-spacing:1.6px;text-transform:uppercase;color:var(--teal);border:1px solid color-mix(in srgb,var(--teal) 32%,transparent);border-radius:100px;padding:7px 14px}
-.top h1{font-weight:900;font-size:clamp(34px,5.2vw,52px);line-height:1.06;letter-spacing:-1.2px;margin:20px 0 14px}
-.top h1 span{color:var(--teal)}
-.top p{color:var(--muted);font-size:17px;line-height:1.7;max-width:42em;margin:0}
-.toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding:10px 0 12px}
-.tabs{display:flex;flex-wrap:wrap;gap:8px}
-.tabs a,.tabs button{text-decoration:none;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 13px;font:600 13px Inter,sans-serif;cursor:pointer}
-.tabs a:hover,.tabs button:hover,.tabs button[aria-pressed=true]{border-color:color-mix(in srgb,var(--teal) 50%,transparent);color:var(--teal)}
-.search{flex:1;min-width:220px;max-width:360px}
+.app{display:grid;grid-template-columns:var(--sidebar) minmax(0,1fr);min-height:100vh}
+.sidebar{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;gap:16px;padding:22px 18px;border-right:1px solid var(--line);background:color-mix(in srgb,var(--bg) 92%,var(--card));overflow:auto}
+.brand{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.brand img{height:26px;width:auto;display:block}
+:root[data-theme=dark] .brand img,.mobile-bar img{filter:none}
+:root[data-theme=dark] .brand img{filter:brightness(1.9) saturate(.8)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .brand img{filter:brightness(1.9) saturate(.8)}}
+.hub-name{margin:0;font:500 12px/1.4 'IBM Plex Mono',monospace;letter-spacing:.4px;text-transform:uppercase;color:var(--teal)}
+.theme-toggle,.menu-btn{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:7px 12px;font:600 12px Inter,sans-serif;cursor:pointer;white-space:nowrap;flex:none}
+.search label{display:block;margin-bottom:6px;font:500 11px 'IBM Plex Mono',monospace;letter-spacing:1px;text-transform:uppercase;color:var(--muted)}
 .search input{width:100%;height:42px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:0 14px;font:15px Inter,sans-serif}
-.search input:focus-visible,.theme-toggle:focus-visible,.tabs a:focus-visible,.tabs button:focus-visible,.link:focus-visible,.tool:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
-.section{padding:22px 0 18px;scroll-margin-top:84px}
-.section h2{font-size:28px;font-weight:700;letter-spacing:-.4px}
-.section .sub{color:var(--muted);margin:8px 0 18px}
+.nav{display:flex;flex-direction:column;gap:6px}
+.nav a{display:block;text-decoration:none;color:var(--ink);border:1px solid transparent;border-radius:12px;padding:10px 12px;font:600 14px Inter,sans-serif}
+.nav a:hover{background:var(--soft)}
+.nav a[aria-current=page]{background:var(--card);border-color:color-mix(in srgb,var(--teal) 45%,transparent);color:var(--teal)}
+.sidebar-foot{margin-top:auto;font-size:12px;color:var(--muted);line-height:1.5}
+.main{padding:32px 36px 48px;max-width:1120px}
+.section h2{font-size:32px;font-weight:800;letter-spacing:-.5px}
+.section .sub{color:var(--muted);margin:8px 0 20px;max-width:46em}
 .tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-@media(max-width:900px){.tools{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:620px){.tools{grid-template-columns:minmax(0,1fr)}}
 .tool{display:flex;flex-direction:column;gap:8px;padding:18px 18px 16px;border-radius:16px;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);box-shadow:0 18px 40px -28px var(--shadow);transition:transform .15s,border-color .15s}
 .tool:hover{transform:translateY(-2px);border-color:color-mix(in srgb,var(--teal) 45%,transparent)}
-.tool .tag{font:500 11px 'IBM Plex Mono',monospace;letter-spacing:1px;text-transform:uppercase;color:#8A6D2F}
+.tool .tag,.result-section{font:500 11px 'IBM Plex Mono',monospace;letter-spacing:1px;text-transform:uppercase;color:var(--brass)}
 .tool h3{font-size:20px;font-weight:700;letter-spacing:-.3px}
 .tool p{margin:0;font-size:14.5px;line-height:1.55;color:var(--muted)}
 .tool .go{margin-top:auto;font-weight:600;font-size:14px;color:var(--teal)}
 .links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-@media(max-width:760px){.links{grid-template-columns:minmax(0,1fr)}}
 .link{display:flex;flex-direction:column;gap:12px;padding:24px 26px;border-radius:18px;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);box-shadow:0 24px 60px -30px var(--shadow);transition:transform .15s,border-color .15s}
 .link:hover{transform:translateY(-2px);border-color:color-mix(in srgb,var(--teal) 45%,transparent)}
 .link.dark{background:#274F55;border-color:#274F55;color:#FAFAF7}
-.link .tag{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:12px;letter-spacing:1.2px;text-transform:uppercase;color:#8A6D2F}
+.link .tag{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:12px;letter-spacing:1.2px;text-transform:uppercase;color:var(--brass)}
 .link.dark .tag{color:#CBA95E}
 .link h3{font-size:24px;font-weight:700;letter-spacing:-.4px;line-height:1.15}
 .link p{margin:0;font-size:15.5px;line-height:1.6;color:var(--muted)}
@@ -68,266 +61,333 @@ header img{height:26px;width:auto;display:block}
 .link.dark .go{background:#FAFAF7;color:#274F55}
 .link .url{font-size:12px;color:var(--muted)}
 .link.dark .url{color:rgba(250,250,247,.6)}
+.result-section{display:none;margin:0 0 8px}
+body.searching .result-section{display:block}
+body.searching .section{margin-bottom:28px}
 .hidden{display:none!important}
-.empty{display:none;padding:18px;border:1px dashed var(--line);border-radius:14px;color:var(--muted);margin:12px 0 24px}
+.empty{display:none;padding:18px;border:1px dashed var(--line);border-radius:14px;color:var(--muted)}
 .note{margin:16px 0 0;padding:14px 16px;border-radius:14px;background:var(--soft);border:1px solid var(--line);color:var(--muted);font-size:14.5px}
 .glance{margin-top:18px;border-top:1px solid var(--line);padding-top:18px}
 .glance h3{font-size:18px;font-weight:700;margin-bottom:4px}
 .glance .sub{margin:0 0 14px}
 .facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line)}
-@media(max-width:760px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(3){border-left:0;padding-left:0}}
 .facts div{padding:16px 14px 4px 0}.facts div+div{border-left:1px solid var(--line);padding-left:16px}
 .facts b{display:block;font:900 26px/1 'Schibsted Grotesk',sans-serif;color:var(--deep);letter-spacing:-.5px}
 .facts small{display:block;font-size:13px;color:var(--muted);margin-top:8px;line-height:1.45}
-footer{border-top:1px solid var(--line);margin-top:36px;padding:24px 0 36px;font-size:13px;color:var(--muted)}
+footer{margin-top:36px;padding-top:18px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+.mobile-bar{display:none}
+.search input:focus-visible,.theme-toggle:focus-visible,.menu-btn:focus-visible,.nav a:focus-visible,.link:focus-visible,.tool:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+@media (max-width:980px){.tools{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:860px){
+  .app{display:block}
+  .sidebar{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line);padding:14px 16px 16px}
+  .brand{display:none}
+  .mobile-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
+  .mobile-bar img{height:24px;width:auto}
+  :root[data-theme=dark] .mobile-bar img{filter:brightness(1.9) saturate(.8)}
+  @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .mobile-bar img{filter:brightness(1.9) saturate(.8)}}
+  .mobile-actions{display:flex;gap:8px}
+  .nav{display:none}
+  .sidebar.menu-open .nav{display:flex}
+  .main{padding:22px 16px 36px}
+  .links,.tools,.facts{grid-template-columns:minmax(0,1fr)}
+  .facts div+div{border-left:0;padding-left:0;border-top:1px solid var(--line)}
+}
+@media (max-width:620px){.tools{grid-template-columns:minmax(0,1fr)}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<header>
-  <div class="wrap">
-    <img src="logo.png" alt="LeadClient">
-    <div class="header-actions">
-      <span class="mono" style="font-size:12px;color:var(--muted)">Inside Sales Hub</span>
-      <button class="theme-toggle" type="button" data-theme-toggle>Dark mode</button>
-    </div>
-  </div>
-</header>
-<main class="wrap">
-  <section class="top">
-    <span class="pill mono">Inside Sales · Information Center</span>
-    <h1>LeadClient Inside Sales Hub<br><span>Everything in one place.</span></h1>
-    <p>Bookmark this page. It is the single repository for daily tools and logins, campaign one-pagers, playbooks, workflows, and pay or benefits resources for the Utah intake team.</p>
-  </section>
-
-  <div class="toolbar">
-    <nav class="tabs" aria-label="Section jump links">
-      <a href="#tools">Daily Tools &amp; Logins</a>
-      <a href="#campaigns">Campaigns</a>
-      <a href="#playbooks">Playbooks &amp; Workflows</a>
-      <a href="#commissions">Commissions</a>
-      <a href="#benefits">Pay &amp; Benefits</a>
-    </nav>
-    <div class="search">
-      <label class="mono" for="hub-search" style="position:absolute;left:-9999px">Search the hub</label>
-      <input id="hub-search" type="search" placeholder="Search tools, campaigns, playbooks" autocomplete="off">
-    </div>
-  </div>
-  <div class="tabs" style="padding-bottom:8px" role="group" aria-label="Category filter">
-    <button type="button" data-filter="all" aria-pressed="true">All</button>
-    <button type="button" data-filter="tools" aria-pressed="false">Daily Tools</button>
-    <button type="button" data-filter="campaigns" aria-pressed="false">Campaigns</button>
-    <button type="button" data-filter="playbooks" aria-pressed="false">Playbooks</button>
-    <button type="button" data-filter="commissions" aria-pressed="false">Commissions</button>
-    <button type="button" data-filter="benefits" aria-pressed="false">Pay &amp; Benefits</button>
-  </div>
-
-  <section class="section" id="tools" data-section="tools">
-    <h2>Daily Tools &amp; Logins</h2>
-    <p class="sub">Quick launch for the systems you use on every shift.</p>
-    <div class="tools">
-      <a class="tool" data-card data-category="tools" data-search="hubspot crm pipeline screening card calling texting login" href="https://app-na2.hubspot.com/contacts/248309892/" target="_blank" rel="noopener">
-        <span class="tag">CRM</span>
-        <h3>HubSpot CRM</h3>
-        <p>LeadClient’s live intake pipeline, Screening Card, calling, and texting.</p>
-        <span class="go">Open HubSpot →</span>
-      </a>
-      <a class="tool" data-card data-category="tools" data-search="gmail email inbox leadclient.com" href="https://mail.google.com/" target="_blank" rel="noopener">
-        <span class="tag">Email</span>
-        <h3>Gmail</h3>
-        <p>Your @leadclient.com work inbox.</p>
-        <span class="go">Open Gmail →</span>
-      </a>
-      <a class="tool" data-card data-category="tools" data-search="google calendar callbacks schedule syncs" href="https://calendar.google.com/" target="_blank" rel="noopener">
-        <span class="tag">Schedule</span>
-        <h3>Google Calendar</h3>
-        <p>Team syncs, callbacks, and your daily schedule.</p>
-        <span class="go">Open Calendar →</span>
-      </a>
-      <a class="tool" data-card data-category="tools" data-search="google drive files assets shared" href="https://drive.google.com/" target="_blank" rel="noopener">
-        <span class="tag">Files</span>
-        <h3>Google Drive</h3>
-        <p>Shared LeadClient files and assets.</p>
-        <span class="go">Open Drive →</span>
-      </a>
-      <a class="tool" data-card data-category="tools" data-search="slack chat questions escalations poweresq" href="https://poweresq.slack.com/" target="_blank" rel="noopener">
-        <span class="tag">Chat</span>
-        <h3>Slack</h3>
-        <p>Team chat, quick questions, and escalations.</p>
-        <span class="go">Open Slack →</span>
-      </a>
-      <a class="tool" data-card data-category="tools" data-search="email signature generator gmail official" href="https://leadclient-signatures.vercel.app/" target="_blank" rel="noopener">
-        <span class="tag">Setup</span>
-        <h3>Email Signature Generator</h3>
-        <p>Create and copy your official LeadClient Gmail signature.</p>
-        <span class="go">Open generator →</span>
-      </a>
-      <a class="tool" data-card data-category="tools" data-search="hubspot academy training crm calling sales modules" href="https://academy.hubspot.com/" target="_blank" rel="noopener">
-        <span class="tag">Training</span>
-        <h3>HubSpot Academy</h3>
-        <p>CRM, calling, and sales training modules.</p>
-        <span class="go">Open Academy →</span>
-      </a>
-    </div>
-  </section>
-
-  <section class="section" id="campaigns" data-section="campaigns">
-    <h2>Campaign One-Pagers</h2>
-    <p class="sub">Screening rules, Handling Firm routing, and retainer packets for the five active campaigns.</p>
-    <div class="links">
-      <a class="link" data-card data-category="campaigns" data-search="social media harm smh douglas london lanier mankin" href="docs/campaigns/social-media-harm.html">
-        <span class="tag mono"><span>Campaign</span><span>One-pager</span></span>
-        <h3>Social Media Harm</h3>
-        <p>Age, hours, platforms, injury, treatment, and signer rules across the Handling Firms on the card.</p>
-        <span class="go">Open one-pager →</span>
-        <span class="url mono">Campaign one-pager</span>
-      </a>
-      <a class="link" data-card data-category="campaigns" data-search="rideshare assault uber lyft passenger peiffer wolf" href="docs/campaigns/rideshare-assault.html">
-        <span class="tag mono"><span>Campaign</span><span>One-pager</span></span>
-        <h3>Rideshare Assault</h3>
-        <p>Passenger screening for Uber and Lyft claims, receipt rules, reporting, and Handling Firm routing.</p>
-        <span class="go">Open one-pager →</span>
-        <span class="url mono">Campaign one-pager</span>
-      </a>
-      <a class="link" data-card data-category="campaigns" data-search="rideshare driver uber lyft peiffer wolf cbw" href="docs/campaigns/rideshare-driver.html">
-        <span class="tag mono"><span>Campaign</span><span>One-pager</span></span>
-        <h3>Rideshare Driver</h3>
-        <p>Driver-claim screening, proof of ride, assault rules, and the Peiffer Wolf + CBW living packet.</p>
-        <span class="go">Open one-pager →</span>
-        <span class="url mono">Campaign one-pager</span>
-      </a>
-      <a class="link" data-card data-category="campaigns" data-search="apple airtag stalking cbw aylstock police report" href="docs/campaigns/apple-airtag-stalking.html">
-        <span class="tag mono"><span>Campaign</span><span>One-pager</span></span>
-        <h3>Apple AirTag Stalking</h3>
-        <p>AirTag tracking, police report, harm, alert failures, and CBW / Aylstock retainer packets.</p>
-        <span class="go">Open one-pager →</span>
-        <span class="url mono">Campaign one-pager</span>
-      </a>
-      <a class="link" data-card data-category="campaigns" data-search="depo provera meningioma cornell monsour matthews" href="docs/campaigns/depo-provera.html">
-        <span class="tag mono"><span>Campaign</span><span>One-pager</span></span>
-        <h3>Depo-Provera</h3>
-        <p>Meningioma screening, shot history, firm-specific diagnosis rules, and Handling Firm priority.</p>
-        <span class="go">Open one-pager →</span>
-        <span class="url mono">Campaign one-pager</span>
-      </a>
-    </div>
-  </section>
-
-  <section class="section" id="playbooks" data-section="playbooks">
-    <h2>Playbooks &amp; Workflows</h2>
-    <p class="sub">How to work a Potential Client from first contact through a signed case for the Handling Firm.</p>
-    <div class="links">
-      <a class="link" data-card data-category="playbooks" data-search="intake playbook terminology pipeline scorecard talk track sms compliance potential clients handling firm" href="docs/playbooks/intake-playbook.html">
-        <span class="tag mono"><span>Playbook</span><span>HTML guide</span></span>
-        <h3>Intake Playbook</h3>
-        <p>Terminology, the 11 pipeline stages, scorecard metrics, one-call close, signer roles, follow-up texts, and compliance rules.</p>
-        <span class="go">Open the playbook →</span>
-        <span class="url mono">Playbook · HTML guide</span>
-      </a>
-      <a class="link" data-card data-category="playbooks" data-search="hubspot intake workflow adobe sign retainer pdf" href="docs/workflows/hubspot-intake-workflow.pdf" target="_blank" rel="noopener">
-        <span class="tag mono"><span>Workflow</span><span>PDF guide</span></span>
-        <h3>HubSpot Intake Workflow</h3>
-        <p>End-to-end path from a new Potential Client in HubSpot through screening, retainer send, e-sign, and Retained.</p>
-        <span class="go">Open the workflow PDF →</span>
-        <span class="url mono">Workflow · PDF guide</span>
-      </a>
-    </div>
-  </section>
-
-  <section class="section" id="commissions" data-section="commissions">
-    <h2>Commissions</h2>
-    <p class="sub">The commission plan graphics and the calculator for this month’s credits.</p>
-    <div class="links">
-      <a class="link" data-card data-category="commissions" data-search="commission plan graphics pay payout credits drive pdf" href="https://drive.google.com/file/d/15aN5CL9wYRv4xZY9O4hiZJluc4U2cw0U/view?usp=drive_link" target="_blank" rel="noopener">
-        <span class="tag mono"><span>Comp plan</span><span>PDF · Google Drive</span></span>
-        <h3>Commission plan graphics</h3>
-        <p>How commission is calculated, the payout table in 5% steps, what counts as one or two credits, and the first-month quota schedule.</p>
-        <span class="go">Open the comp plan →</span>
-        <span class="url mono">Comp plan · Google Drive PDF</span>
-      </a>
-      <a class="link dark" data-card data-category="commissions" data-search="commission calculator credits quota pay" href="calculator/">
-        <span class="tag mono"><span>Tool</span><span>Web app</span></span>
-        <h3>Commission calculator</h3>
-        <p>Enter credits and quota to see this month’s commission, total pay, and annual pace, plus a mid-month pace check.</p>
-        <span class="go">Open the calculator →</span>
-        <span class="url mono">Calculator · Interactive tool</span>
-      </a>
-    </div>
-    <div class="glance">
-      <h3>Plan highlights</h3>
-      <p class="sub">Full details are in the commission plan graphics.</p>
-      <div class="facts">
-        <div><b>$40K</b><small>Guaranteed base</small></div>
-        <div><b>$60K</b><small>OTE at 90 credits a month</small></div>
-        <div><b>2×</b><small>Credits for harder-to-screen cases</small></div>
-        <div><b>30 days</b><small>A retainer counts once it holds 30 days</small></div>
+<div class="app">
+  <aside class="sidebar" id="sidebar">
+    <div class="mobile-bar">
+      <img src="logo.png" alt="LeadClient">
+      <div class="mobile-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle>Dark mode</button>
+        <button class="menu-btn" type="button" id="menu-btn" aria-expanded="false" aria-controls="hub-nav">Menu</button>
       </div>
     </div>
-  </section>
-
-  <section class="section" id="benefits" data-section="benefits">
-    <h2>Pay, Payroll &amp; Benefits</h2>
-    <p class="sub">Pay stubs, tax forms, and benefits enrollment.</p>
-    <div class="links">
-      <a class="link" data-card data-category="benefits" data-search="quickbooks workforce payroll pay stubs direct deposit tax forms" href="https://workforce.intuit.com/" target="_blank" rel="noopener">
-        <span class="tag mono"><span>Payroll</span><span>QuickBooks</span></span>
-        <h3>QuickBooks Workforce</h3>
-        <p>Payroll, pay stubs, direct deposit, and tax forms.</p>
-        <span class="go">Open Workforce →</span>
-        <span class="url mono">Payroll · Workforce portal</span>
-      </a>
-      <a class="link" data-card data-category="benefits" data-search="ease benefits health dental vision enrollment karina philyaw" href="https://leadclientbenefits.ease.com/" target="_blank" rel="noopener">
-        <span class="tag mono"><span>Benefits</span><span>Ease portal</span></span>
-        <h3>Ease Benefits Portal</h3>
-        <p>Health, dental, vision, and benefits enrollment. Benefits questions: Karina Philyaw, kphilyaw@leadclient.com.</p>
-        <span class="go">Open Ease →</span>
-        <span class="url mono">Benefits · Ease portal</span>
-      </a>
+    <div class="brand">
+      <img src="logo.png" alt="LeadClient">
+      <button class="theme-toggle" type="button" data-theme-toggle>Dark mode</button>
     </div>
-    <p class="note">Questions about benefits go to Karina Philyaw at <a href="mailto:kphilyaw@leadclient.com">kphilyaw@leadclient.com</a>.</p>
-  </section>
+    <p class="hub-name">Inside Sales Hub</p>
+    <div class="search">
+      <label for="hub-search">Search</label>
+      <input id="hub-search" type="search" placeholder="Search every section" autocomplete="off">
+    </div>
+    <nav class="nav" id="hub-nav" aria-label="Hub sections">
+      <a href="#tools" data-nav="tools">Daily Tools &amp; Logins</a>
+      <a href="#campaigns" data-nav="campaigns">Campaign One-Pagers</a>
+      <a href="#playbooks" data-nav="playbooks">Playbooks &amp; Workflows</a>
+      <a href="#commissions" data-nav="commissions">Commissions</a>
+      <a href="#hr" data-nav="hr">HR</a>
+    </nav>
+    <p class="sidebar-foot">Utah intake team. Pick a section, or search across the hub.</p>
+  </aside>
 
-  <p class="empty" id="empty-state">No resources match that search.</p>
-</main>
-<footer><div class="wrap">LeadClient · Utah Intake Team · Inside Sales Hub. Questions about a live case? Ask your manager.</div></footer>
+  <div class="main">
+    <section class="section" id="tools" data-section="tools" data-label="Daily Tools &amp; Logins">
+      <h2>Daily Tools &amp; Logins</h2>
+      <p class="sub">Quick launch for the systems you use on every shift.</p>
+      <div class="tools">
+        <a class="tool" data-card data-category="tools" data-search="hubspot crm pipeline screening card calling texting login" href="https://app-na2.hubspot.com/contacts/248309892/" target="_blank" rel="noopener">
+          <span class="result-section">Daily Tools &amp; Logins</span>
+          <span class="tag">CRM</span>
+          <h3>HubSpot CRM</h3>
+          <p>LeadClient’s live intake pipeline, Screening Card, calling, and texting.</p>
+          <span class="go">Open HubSpot →</span>
+        </a>
+        <a class="tool" data-card data-category="tools" data-search="gmail email inbox leadclient.com" href="https://mail.google.com/" target="_blank" rel="noopener">
+          <span class="result-section">Daily Tools &amp; Logins</span>
+          <span class="tag">Email</span>
+          <h3>Gmail</h3>
+          <p>Your @leadclient.com work inbox.</p>
+          <span class="go">Open Gmail →</span>
+        </a>
+        <a class="tool" data-card data-category="tools" data-search="google calendar callbacks schedule syncs" href="https://calendar.google.com/" target="_blank" rel="noopener">
+          <span class="result-section">Daily Tools &amp; Logins</span>
+          <span class="tag">Schedule</span>
+          <h3>Google Calendar</h3>
+          <p>Team syncs, callbacks, and your daily schedule.</p>
+          <span class="go">Open Calendar →</span>
+        </a>
+        <a class="tool" data-card data-category="tools" data-search="google drive files assets shared" href="https://drive.google.com/" target="_blank" rel="noopener">
+          <span class="result-section">Daily Tools &amp; Logins</span>
+          <span class="tag">Files</span>
+          <h3>Google Drive</h3>
+          <p>Shared LeadClient files and assets.</p>
+          <span class="go">Open Drive →</span>
+        </a>
+        <a class="tool" data-card data-category="tools" data-search="slack chat questions escalations poweresq" href="https://poweresq.slack.com/" target="_blank" rel="noopener">
+          <span class="result-section">Daily Tools &amp; Logins</span>
+          <span class="tag">Chat</span>
+          <h3>Slack</h3>
+          <p>Team chat, quick questions, and escalations.</p>
+          <span class="go">Open Slack →</span>
+        </a>
+        <a class="tool" data-card data-category="tools" data-search="email signature generator gmail official" href="https://leadclient-signatures.vercel.app/" target="_blank" rel="noopener">
+          <span class="result-section">Daily Tools &amp; Logins</span>
+          <span class="tag">Setup</span>
+          <h3>Email Signature Generator</h3>
+          <p>Create and copy your official LeadClient Gmail signature.</p>
+          <span class="go">Open generator →</span>
+        </a>
+        <a class="tool" data-card data-category="tools" data-search="hubspot academy training crm calling sales modules" href="https://academy.hubspot.com/" target="_blank" rel="noopener">
+          <span class="result-section">Daily Tools &amp; Logins</span>
+          <span class="tag">Training</span>
+          <h3>HubSpot Academy</h3>
+          <p>CRM, calling, and sales training modules.</p>
+          <span class="go">Open Academy →</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section hidden" id="campaigns" data-section="campaigns" data-label="Campaign One-Pagers">
+      <h2>Campaign One-Pagers</h2>
+      <p class="sub">Educational guides for the five active campaigns: what the claim is, who is generally eligible, key questions, common disqualifiers, and call tips.</p>
+      <div class="links">
+        <a class="link" data-card data-category="campaigns" data-search="social media harm smh instagram tiktok snapchat youtube facebook mental health" href="docs/campaigns/social-media-harm.html">
+          <span class="result-section">Campaign One-Pagers</span>
+          <span class="tag mono"><span>Campaign</span><span>Guide</span></span>
+          <h3>Social Media Harm</h3>
+          <p>What the claim is, who is generally eligible, the questions that matter, and how to talk with parents and young adults.</p>
+          <span class="go">Open guide →</span>
+          <span class="url mono">Educational guide</span>
+        </a>
+        <a class="link" data-card data-category="campaigns" data-search="rideshare assault uber lyft passenger receipt reporting" href="docs/campaigns/rideshare-assault.html">
+          <span class="result-section">Campaign One-Pagers</span>
+          <span class="tag mono"><span>Campaign</span><span>Guide</span></span>
+          <h3>Rideshare Assault</h3>
+          <p>Passenger claims for Uber and Lyft rides: eligibility, the questions to ask gently, common disqualifiers, and call tips.</p>
+          <span class="go">Open guide →</span>
+          <span class="url mono">Educational guide</span>
+        </a>
+        <a class="link" data-card data-category="campaigns" data-search="rideshare driver uber lyft passenger assault proof of ride" href="docs/campaigns/rideshare-driver.html">
+          <span class="result-section">Campaign One-Pagers</span>
+          <span class="tag mono"><span>Campaign</span><span>Guide</span></span>
+          <h3>Rideshare Driver</h3>
+          <p>Driver claims when a passenger assaulted them: eligibility, proof of the ride, disqualifiers, and how to talk about it.</p>
+          <span class="go">Open guide →</span>
+          <span class="url mono">Educational guide</span>
+        </a>
+        <a class="link" data-card data-category="campaigns" data-search="apple airtag stalking police report harm alert" href="docs/campaigns/apple-airtag-stalking.html">
+          <span class="result-section">Campaign One-Pagers</span>
+          <span class="tag mono"><span>Campaign</span><span>Guide</span></span>
+          <h3>Apple AirTag Stalking</h3>
+          <p>Secret AirTag tracking: who is generally eligible, the police report and alert questions, disqualifiers, and safety tips.</p>
+          <span class="go">Open guide →</span>
+          <span class="url mono">Educational guide</span>
+        </a>
+        <a class="link" data-card data-category="campaigns" data-search="depo provera meningioma shot diagnosis mri ct" href="docs/campaigns/depo-provera.html">
+          <span class="result-section">Campaign One-Pagers</span>
+          <span class="tag mono"><span>Campaign</span><span>Guide</span></span>
+          <h3>Depo-Provera</h3>
+          <p>Meningioma claims tied to the Depo-Provera shot: eligibility, shot history questions, disqualifiers, and call tips.</p>
+          <span class="go">Open guide →</span>
+          <span class="url mono">Educational guide</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section hidden" id="playbooks" data-section="playbooks" data-label="Playbooks &amp; Workflows">
+      <h2>Playbooks &amp; Workflows</h2>
+      <p class="sub">How to work a Potential Client from first contact through a signed case for the Handling Firm.</p>
+      <div class="links">
+        <a class="link" data-card data-category="playbooks" data-search="intake playbook terminology pipeline scorecard talk track sms compliance potential clients handling firm" href="docs/playbooks/intake-playbook.html">
+          <span class="result-section">Playbooks &amp; Workflows</span>
+          <span class="tag mono"><span>Playbook</span><span>HTML guide</span></span>
+          <h3>Intake Playbook</h3>
+          <p>Terminology, the 11 pipeline stages, scorecard metrics, one-call close, signer roles, follow-up texts, and compliance rules.</p>
+          <span class="go">Open the playbook →</span>
+          <span class="url mono">Playbook · HTML guide</span>
+        </a>
+        <a class="link" data-card data-category="playbooks" data-search="hubspot intake workflow adobe sign retainer pdf" href="docs/workflows/hubspot-intake-workflow.pdf" target="_blank" rel="noopener">
+          <span class="result-section">Playbooks &amp; Workflows</span>
+          <span class="tag mono"><span>Workflow</span><span>PDF guide</span></span>
+          <h3>HubSpot Intake Workflow</h3>
+          <p>End-to-end path from a new Potential Client in HubSpot through screening, retainer send, e-sign, and Retained.</p>
+          <span class="go">Open the workflow PDF →</span>
+          <span class="url mono">Workflow · PDF guide</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section hidden" id="commissions" data-section="commissions" data-label="Commissions">
+      <h2>Commissions</h2>
+      <p class="sub">The commission plan graphics and the calculator for this month’s credits.</p>
+      <div class="links">
+        <a class="link" data-card data-category="commissions" data-search="commission plan graphics pay payout credits drive pdf" href="https://drive.google.com/file/d/15aN5CL9wYRv4xZY9O4hiZJluc4U2cw0U/view?usp=drive_link" target="_blank" rel="noopener">
+          <span class="result-section">Commissions</span>
+          <span class="tag mono"><span>Comp plan</span><span>PDF · Google Drive</span></span>
+          <h3>Commission plan graphics</h3>
+          <p>How commission is calculated, the payout table in 5% steps, what counts as one or two credits, and the first-month quota schedule.</p>
+          <span class="go">Open the comp plan →</span>
+          <span class="url mono">Comp plan · Google Drive PDF</span>
+        </a>
+        <a class="link dark" data-card data-category="commissions" data-search="commission calculator credits quota pay" href="calculator/">
+          <span class="result-section">Commissions</span>
+          <span class="tag mono"><span>Tool</span><span>Web app</span></span>
+          <h3>Commission calculator</h3>
+          <p>Enter credits and quota to see this month’s commission, total pay, and annual pace, plus a mid-month pace check.</p>
+          <span class="go">Open the calculator →</span>
+          <span class="url mono">Calculator · Interactive tool</span>
+        </a>
+      </div>
+      <div class="glance">
+        <h3>Plan highlights</h3>
+        <p class="sub">Full details are in the commission plan graphics.</p>
+        <div class="facts">
+          <div><b>$40K</b><small>Guaranteed base</small></div>
+          <div><b>$60K</b><small>OTE at 90 credits a month</small></div>
+          <div><b>2×</b><small>Credits for harder-to-screen cases</small></div>
+          <div><b>30 days</b><small>A retainer counts once it holds 30 days</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section hidden" id="hr" data-section="hr" data-label="HR">
+      <h2>HR</h2>
+      <p class="sub">Payroll, pay stubs, tax forms, and benefits enrollment.</p>
+      <div class="links">
+        <a class="link" data-card data-category="hr" data-search="quickbooks workforce payroll pay stubs direct deposit tax forms hr" href="https://workforce.intuit.com/" target="_blank" rel="noopener">
+          <span class="result-section">HR</span>
+          <span class="tag mono"><span>Payroll</span><span>QuickBooks</span></span>
+          <h3>QuickBooks Workforce</h3>
+          <p>Payroll, pay stubs, direct deposit, and tax forms.</p>
+          <span class="go">Open Workforce →</span>
+          <span class="url mono">Payroll · Workforce portal</span>
+        </a>
+        <a class="link" data-card data-category="hr" data-search="ease benefits health dental vision enrollment karina philyaw hr" href="https://leadclientbenefits.ease.com/" target="_blank" rel="noopener">
+          <span class="result-section">HR</span>
+          <span class="tag mono"><span>Benefits</span><span>Ease portal</span></span>
+          <h3>Ease Benefits Portal</h3>
+          <p>Health, dental, vision, and benefits enrollment. Benefits questions: Karina Philyaw, kphilyaw@leadclient.com.</p>
+          <span class="go">Open Ease →</span>
+          <span class="url mono">Benefits · Ease portal</span>
+        </a>
+      </div>
+      <p class="note">Questions about benefits go to Karina Philyaw at <a href="mailto:kphilyaw@leadclient.com">kphilyaw@leadclient.com</a>.</p>
+    </section>
+
+    <p class="empty" id="empty-state">No resources match that search.</p>
+    <footer>LeadClient · Utah Intake Team · Inside Sales Hub. Questions about a live case? Ask your manager.</footer>
+  </div>
+</div>
 <script src="docs/assets/docs.js"></script>
 <script>
 (function () {
+  const sections = ["tools", "campaigns", "playbooks", "commissions", "hr"];
+  const aliases = { benefits: "hr", tools: "tools" };
   const input = document.getElementById("hub-search");
   const cards = Array.from(document.querySelectorAll("[data-card]"));
-  const sections = Array.from(document.querySelectorAll("[data-section]"));
+  const panes = Array.from(document.querySelectorAll("[data-section]"));
+  const navLinks = Array.from(document.querySelectorAll("[data-nav]"));
   const empty = document.getElementById("empty-state");
-  const buttons = Array.from(document.querySelectorAll("[data-filter]"));
-  let filter = "all";
+  const sidebar = document.getElementById("sidebar");
+  const menuBtn = document.getElementById("menu-btn");
+  let active = "tools";
 
-  function apply() {
+  function sectionFromHash() {
+    const raw = (location.hash || "").replace(/^#/, "").toLowerCase();
+    if (!raw) return "tools";
+    if (aliases[raw]) return aliases[raw];
+    return sections.indexOf(raw) === -1 ? "tools" : raw;
+  }
+
+  function setMenu(open) {
+    sidebar.classList.toggle("menu-open", open);
+    menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+  }
+
+  function render() {
     const q = (input.value || "").trim().toLowerCase();
+    const searching = q.length > 0;
+    document.body.classList.toggle("searching", searching);
     let visible = 0;
+
     cards.forEach(function (card) {
       const hay = ((card.dataset.search || "") + " " + card.textContent).toLowerCase();
-      const catOk = filter === "all" || card.dataset.category === filter;
-      const textOk = !q || hay.indexOf(q) !== -1;
-      const show = catOk && textOk;
+      const show = searching ? hay.indexOf(q) !== -1 : card.dataset.category === active;
       card.classList.toggle("hidden", !show);
       if (show) visible += 1;
     });
-    sections.forEach(function (section) {
-      const any = section.querySelector("[data-card]:not(.hidden)");
-      section.classList.toggle("hidden", !any);
+
+    panes.forEach(function (pane) {
+      const any = pane.querySelector("[data-card]:not(.hidden)");
+      const show = searching ? Boolean(any) : pane.dataset.section === active;
+      pane.classList.toggle("hidden", !show);
     });
-    empty.style.display = visible ? "none" : "block";
+
+    navLinks.forEach(function (link) {
+      if (!searching && link.dataset.nav === active) link.setAttribute("aria-current", "page");
+      else link.removeAttribute("aria-current");
+    });
+
+    empty.style.display = searching && !visible ? "block" : "none";
   }
 
-  input.addEventListener("input", apply);
-  buttons.forEach(function (btn) {
-    btn.addEventListener("click", function () {
-      filter = btn.dataset.filter;
-      buttons.forEach(function (other) {
-        other.setAttribute("aria-pressed", other === btn ? "true" : "false");
-      });
-      apply();
+  function applyHash() {
+    active = sectionFromHash();
+    render();
+  }
+
+  navLinks.forEach(function (link) {
+    link.addEventListener("click", function () {
+      input.value = "";
+      active = link.dataset.nav;
+      setMenu(false);
+      render();
     });
   });
+
+  menuBtn.addEventListener("click", function () {
+    setMenu(!sidebar.classList.contains("menu-open"));
+  });
+
+  input.addEventListener("input", render);
+  window.addEventListener("hashchange", applyHash);
+  applyHash();
 })();
 </script>
 </body>

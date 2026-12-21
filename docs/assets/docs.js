@@ -9,11 +9,11 @@
   }
 
   function syncButton() {
-    const btn = document.querySelector("[data-theme-toggle]");
-    if (!btn) return;
     const next = currentTheme() === "dark" ? "light" : "dark";
-    btn.textContent = next === "dark" ? "Dark mode" : "Light mode";
-    btn.setAttribute("aria-label", "Switch to " + next + " mode");
+    document.querySelectorAll("[data-theme-toggle]").forEach(function (btn) {
+      btn.textContent = next === "dark" ? "Dark mode" : "Light mode";
+      btn.setAttribute("aria-label", "Switch to " + next + " mode");
+    });
   }
 
   document.addEventListener("click", function (event) {
