@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rideshare Driver · LeadClient Inside Sales</title>
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" href="../../favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;900&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../../docs/assets/docs.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <img src="../../logo.png" alt="LeadClient">
+    <div class="header-actions">
+      <a class="back" href="../../index.html">← Back to Sales Hub</a>
+      <button class="print-btn no-print" type="button" data-print>Print</button>
+      <button class="theme-toggle no-print" type="button" data-theme-toggle>Dark mode</button>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <span class="pill mono">Campaign one-pager</span>
+    <h1>Rideshare Driver</h1>
+    <p>Driver-claim screening for Uber and Lyft. Handling Firm: Peiffer Wolf (driver). Packets are Peiffer Wolf + CBW.</p>
+    <nav class="toc no-print" aria-label="On this page"><a href="#route">Route</a><a href="#rules">Rules</a><a href="#packets">Packets</a></nav>
+  </section>
+  <article>
+    
+<section id="card">
+  <h2>How the card works</h2>
+  <p>The card reads the deal’s Vertical and asks one question at a time. After each answer it re-checks every Handling Firm’s rules. A firm whose DQ rule fires drops out. Questions only dropped firms needed disappear. When a firm has everything it needs, the card shows <strong>Qualifies for (firm)</strong>. If every firm drops out, it shows why and offers <strong>Disqualified</strong>. A review rule shows <strong>Needs review</strong>. The retainer is locked until the outcome is Qualified.</p>
+  <p><strong>Common opening questions:</strong></p>
+  <ul>
+    <li><strong>C03</strong> Who is on the phone relative to the injured party? (Self / Parent or guardian / POA / Executor)</li>
+    <li><strong>C04</strong> Are you signing for yourself, as a guardian, or for someone who has passed away? (Living / Guardian / Executor or Deceased)</li>
+    <li><strong>C01</strong> Date of birth: entered in <strong>DOB (sensitive)</strong>. Age rules currently show up as manual rep-check Yes/No questions.</li>
+    <li><strong>C02</strong> What state does the person signing live in right now? (Signing state)</li>
+  </ul>
+</section>
+
+<section id="route">
+  <h2>When to use this campaign</h2>
+  <p><strong>Vertical on the card:</strong> Rideshare Driver. Use this one-pager when the Potential Client was the <strong>driver</strong>, not the passenger. Passenger claims stay on <a href="rideshare-assault.html">Rideshare Assault</a>.</p>
+  <p><strong>Handling Firm:</strong> Peiffer Wolf (driver). Retainer packets are “Peiffer Wolf + CBW”.</p>
+  <div class="callout">On the Rideshare Assault card, a driver answer can send the case to review and notes “sign to Peiffer CBW docs.” If the deal’s Vertical is Rideshare Driver, follow this page and the card for that vertical.</div>
+</section>
+<section id="rules">
+  <h2>Screening questions and rules</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Q</th><th>Question</th><th>Rule</th></tr></thead>
+    <tbody>
+      <tr><td>C06</td><td>Do you currently have an attorney for this claim?</td><td><strong>Yes = DQ</strong></td></tr>
+      <tr><td>RS01</td><td>Which platform was it?</td><td>Must be Uber or Lyft. Confirm on the card if that question is shown.</td></tr>
+      <tr><td>RD01</td><td>Proof of ride or incident for a driver</td><td><strong>Rape:</strong> take with whatever info exists. <strong>Other assaults:</strong> trip receipt or other proof (police report, report to Uber or Lyft, trip details email, messages to a friend at the time, audio or video, Ring footage, therapist or medical records). Locked out of the account is recorded, not treated as proof by itself.</td></tr>
+      <tr><td>RD02</td><td>Pick-up and drop-off locations; approximate date</td><td>Needed if there is no receipt, along with some other reporting.</td></tr>
+      <tr><td>RS03</td><td>Did the passenger have a weapon?</td><td><strong>Yes = DQ</strong></td></tr>
+      <tr><td>RS04</td><td>What type of assault happened?</td><td>Verbal only, attempted touching, or grazing = DQ. A thigh or inner thigh isn’t a sexual body part.</td></tr>
+      <tr><td>RS05</td><td>Did it happen in the car, just outside it, or in furtherance of an assault that started in or around the car?</td><td><strong>No = DQ</strong></td></tr>
+      <tr><td>RS08</td><td>When did the incident happen?</td><td>Must be within the statute of limitations. Claims need to be deliverable at least 90 days before the SOL.</td></tr>
+    </tbody>
+  </table></div>
+  <p>The standard signer roles apply. Let the card pick the outcome. If it shows Needs review, don’t send a retainer.</p>
+  <div class="callout warn">These driver rules come from the LeadClient intake criteria workbook and the retainer notes in the onboarding kit. The live Screening Card is the source of truth on the call. If the card and this page disagree, follow the card and ask Kyle.</div>
+</section>
+<section id="packets">
+  <h2>Retainer packets</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Handling Firm match</th><th>Living</th><th>Guardian</th><th>Executor</th></tr></thead>
+    <tbody>
+      <tr><td>Rideshare Driver: Peiffer Wolf (driver)</td><td>RIDESHARE-DRIVER-PW-CBW-LIVING (11 pp., Peiffer Wolf + CBW)</td><td>None in the library</td><td>None in the library</td></tr>
+    </tbody>
+  </table></div>
+  <p>When a role has no packet, the preview shows “No retainer docs in the library for this case.” Check the firm name on the preview before sending.</p>
+</section>
+
+  </article>
+</main>
+<footer><div class="wrap">LeadClient · Utah Intake Team · Rep-facing guide. Follow the Intake Screening Card on the live call.</div></footer>
+<script src="../../docs/assets/docs.js"></script>
+</body>
+</html>
