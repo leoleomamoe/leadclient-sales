@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Social Media Harm · LeadClient Inside Sales</title>
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" href="../../favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;900&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../../docs/assets/docs.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <img src="../../logo.png" alt="LeadClient">
+    <div class="header-actions">
+      <a class="back" href="../../index.html">← Back to Sales Hub</a>
+      <button class="print-btn no-print" type="button" data-print>Print</button>
+      <button class="theme-toggle no-print" type="button" data-theme-toggle>Dark mode</button>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <span class="pill mono">Campaign one-pager</span>
+    <h1>Social Media Harm</h1>
+    <p>Screening rules, Handling Firm priority, and retainer packets for Social Media Harm. Always check the firm name on the preview before sending.</p>
+    <nav class="toc no-print" aria-label="On this page"><a href="#firms">Firms</a><a href="#rules">Rules</a><a href="#dq">Disqualifiers</a><a href="#packets">Packets</a></nav>
+  </section>
+  <article>
+    
+<section id="card">
+  <h2>How the card works</h2>
+  <p>The card reads the deal’s Vertical and asks one question at a time. After each answer it re-checks every Handling Firm’s rules. A firm whose DQ rule fires drops out. Questions only dropped firms needed disappear. When a firm has everything it needs, the card shows <strong>Qualifies for (firm)</strong>. If every firm drops out, it shows why and offers <strong>Disqualified</strong>. A review rule shows <strong>Needs review</strong>. The retainer is locked until the outcome is Qualified.</p>
+  <p><strong>Common opening questions:</strong></p>
+  <ul>
+    <li><strong>C03</strong> Who is on the phone relative to the injured party? (Self / Parent or guardian / POA / Executor)</li>
+    <li><strong>C04</strong> Are you signing for yourself, as a guardian, or for someone who has passed away? (Living / Guardian / Executor or Deceased)</li>
+    <li><strong>C01</strong> Date of birth: entered in <strong>DOB (sensitive)</strong>. Age rules currently show up as manual rep-check Yes/No questions.</li>
+    <li><strong>C02</strong> What state does the person signing live in right now? (Signing state)</li>
+  </ul>
+</section>
+
+<section id="firms">
+  <h2>Handling Firms on the card (priority order)</h2>
+  <ol>
+    <li><strong>Douglas &amp; London</strong> (priority 1; retainer packets are “Douglas &amp; London + Greenberg &amp; Bederman”)</li>
+    <li>Aylstock: <strong>paused, not shown</strong></li>
+    <li><strong>Lanier / Zebersky</strong> (priority 3; retainer packets are “Lanier Law Firm + Bomberger Law Firm”)</li>
+    <li><strong>Law Office of Paul Mankin</strong> (priority 4)</li>
+    <li><strong>R B Brown Law</strong> (priority 5)</li>
+  </ol>
+</section>
+<section id="rules">
+  <h2>Screening questions and rules</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Q</th><th>Question</th><th>Rule</th></tr></thead>
+    <tbody>
+      <tr><td>C03</td><td>Who is on the phone relative to the injured party?</td><td>Signer rule for every firm: <strong>a guardian must sign for a minor.</strong></td></tr>
+      <tr><td>C01</td><td>Date of birth (sensitive)</td><td><strong>Douglas &amp; London:</strong> injured party must be <strong>25 or younger</strong>. <strong>Lanier / Zebersky, Mankin, R B Brown Law:</strong> must be <strong>8 to 25</strong>.</td></tr>
+      <tr><td>S01</td><td>Do you currently have an attorney for this claim?</td><td><strong>Yes = DQ</strong> for every firm.</td></tr>
+      <tr><td>S02</td><td>About how many hours a day did you spend on social media apps? (Under 3 / 3 or more)</td><td><strong>Under 3 = DQ</strong> (Douglas &amp; London, Lanier / Zebersky, Mankin, R B Brown Law).</td></tr>
+      <tr><td>S03</td><td>Which platforms did you use: Instagram, Facebook, TikTok, Snapchat, or YouTube?</td><td>None of those five = DQ for every firm. Each checked platform shows its own hours-per-day box. Fill in the daily hours for every platform checked. No DQ threshold is attached to the per-platform hours. The 3-hour rule is S02.</td></tr>
+      <tr><td>S04</td><td>How old were you when you first started using these apps?</td><td><strong>Douglas &amp; London:</strong> must have started as a minor (under 18). <strong>Lanier / Zebersky, Mankin, R B Brown Law:</strong> must have started <strong>between ages 5 and 17</strong>.</td></tr>
+      <tr><td>S06</td><td>Do you have a valid US Social Security number?</td><td><strong>No = DQ</strong> for Lanier / Zebersky, Mankin, and R B Brown Law.</td></tr>
+      <tr><td>S07</td><td>Have you ever been convicted of fraud?</td><td><strong>Yes = DQ</strong> for every firm.</td></tr>
+      <tr><td>S10</td><td>Is this claim for someone who has passed away?</td><td>Set automatically from C04. <strong>Living</strong> = No. <strong>Executor / Deceased</strong> = Yes, which sends the case to <strong>Mariah for review (death certificate required)</strong>. <strong>Guardian</strong> signers are still asked S10.</td></tr>
+      <tr><td>S05</td><td>Which of these injuries did social media cause or contribute to?</td><td>Qualifying: body dysmorphia, eating disorder, depression / mental health harm, anxiety, suicidal ideation, attempt or completion, physical self-harm. <strong>None = DQ</strong> for every firm.</td></tr>
+      <tr><td>S08</td><td>Do any of these apply? History of abuse in primary home; death of immediate family member within 3 years before diagnosis; felony conviction; frequent drug use by child or parent/guardian; family history of same mental health diagnosis; bipolar, ODD, BPD, autism or schizophrenia diagnosis</td><td><strong>Douglas &amp; London only: 3 or more = DQ.</strong></td></tr>
+      <tr><td>S11</td><td>Have you been treated by a doctor or counselor for any of these?</td><td><strong>Douglas &amp; London:</strong> must have been treated for one of these. <strong>Lanier / Zebersky, Mankin, R B Brown Law:</strong> if not treated, the card asks S13 instead of disqualifying right away.</td></tr>
+      <tr><td>S13</td><td>Did the injury happen in the last 3 months, and do you plan to get professional treatment?</td><td>Only asked when S11 treatment = No. <strong>Yes</strong> keeps Lanier / Zebersky, Mankin, and R B Brown Law. <strong>No = DQ</strong> for those firms.</td></tr>
+      <tr><td>S14</td><td>Has another law firm dropped your case before?</td><td><strong>Douglas &amp; London only: Yes = DQ.</strong></td></tr>
+    </tbody>
+  </table></div>
+  <p>S09, S12, S15, and S16 belong to Aylstock, which is paused and not shown.</p>
+</section>
+<section id="dq">
+  <h2>Instant disqualifiers and signer rules</h2>
+  <p>Already has an attorney · under 3 hours a day on social media · no qualifying platform · fraud conviction · no qualifying injury · current age outside the firm’s range · started using before age 5 (Lanier / Mankin / R B Brown) or at 18 or older (Douglas &amp; London) · no valid US SSN (Lanier / Mankin / R B Brown) · 3+ complicating factors (Douglas &amp; London) · dropped by another firm (Douglas &amp; London) · no treatment and not a recent injury with planned treatment (Lanier / Mankin / R B Brown).</p>
+  <p>A guardian must sign for a minor. Deceased (Executor) claims go to Mariah for review and need a death certificate.</p>
+</section>
+<section id="packets">
+  <h2>Retainer packets (Adobe Acrobat Sign)</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Handling Firm match</th><th>Living</th><th>Guardian</th><th>Executor</th></tr></thead>
+    <tbody>
+      <tr><td>Douglas &amp; London, signer in any state except NY/NJ</td><td>SMH-DL-LIVING-NATIONAL (7 pp.)</td><td>SMH-DL-GUARDIAN-NATIONAL</td><td>SMH-DL-EXECUTOR-NATIONAL</td></tr>
+      <tr><td>Douglas &amp; London, <strong>Signing state NY or NJ</strong></td><td>SMH-DL-LIVING-NY-NJ (33⅓% fee version)</td><td>SMH-DL-GUARDIAN-NY-NJ</td><td>SMH-DL-EXECUTOR-NY-NJ</td></tr>
+      <tr><td>Lanier / Zebersky</td><td>SMH-LANIER-LIVING-NATIONAL (14 pp.)</td><td>SMH-LANIER-GUARDIAN-NATIONAL</td><td>SMH-LANIER-EXECUTOR-NATIONAL</td></tr>
+      <tr><td>R B Brown Law</td><td>SMH-RBBROWN-LIVING-NATIONAL (7 pp.)</td><td>SMH-RBBROWN-GUARDIAN-NATIONAL</td><td>SMH-RBBROWN-EXECUTOR-NATIONAL</td></tr>
+      <tr><td>Law Office of Paul Mankin</td><td>SMH-MANKIN-LIVING-NATIONAL (12 pp.)</td><td>SMH-MANKIN-GUARDIAN-NATIONAL (12 pp.)</td><td>No true Mankin executor packet. An executor case shows “No retainer docs”. Ask Kyle.</td></tr>
+    </tbody>
+  </table></div>
+  <div class="callout warn"><strong>Reps:</strong> always check the firm name on the preview before sending. If the packet’s firm doesn’t match the Handling Firm, stop and ask Kyle. A known Handling Firm no longer borrows another firm’s packet when it has none for that signer role.</div>
+</section>
+
+  </article>
+</main>
+<footer><div class="wrap">LeadClient · Utah Intake Team · Rep-facing guide. Follow the Intake Screening Card on the live call.</div></footer>
+<script src="../../docs/assets/docs.js"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Depo-Provera · LeadClient Inside Sales</title>
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" href="../../favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;900&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../../docs/assets/docs.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <img src="../../logo.png" alt="LeadClient">
+    <div class="header-actions">
+      <a class="back" href="../../index.html">← Back to Sales Hub</a>
+      <button class="print-btn no-print" type="button" data-print>Print</button>
+      <button class="theme-toggle no-print" type="button" data-theme-toggle>Dark mode</button>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <span class="pill mono">Campaign one-pager</span>
+    <h1>Depo-Provera</h1>
+    <p>Meningioma screening for Depo-Provera (medroxyprogesterone acetate). Let the card apply each Handling Firm’s rules.</p>
+    <nav class="toc no-print" aria-label="On this page"><a href="#firms">Firms</a><a href="#rules">Rules</a><a href="#packets">Packets</a></nav>
+  </section>
+  <article>
+    
+<section id="card">
+  <h2>How the card works</h2>
+  <p>The card reads the deal’s Vertical and asks one question at a time. After each answer it re-checks every Handling Firm’s rules. A firm whose DQ rule fires drops out. Questions only dropped firms needed disappear. When a firm has everything it needs, the card shows <strong>Qualifies for (firm)</strong>. If every firm drops out, it shows why and offers <strong>Disqualified</strong>. A review rule shows <strong>Needs review</strong>. The retainer is locked until the outcome is Qualified.</p>
+  <p><strong>Common opening questions:</strong></p>
+  <ul>
+    <li><strong>C03</strong> Who is on the phone relative to the injured party? (Self / Parent or guardian / POA / Executor)</li>
+    <li><strong>C04</strong> Are you signing for yourself, as a guardian, or for someone who has passed away? (Living / Guardian / Executor or Deceased)</li>
+    <li><strong>C01</strong> Date of birth: entered in <strong>DOB (sensitive)</strong>. Age rules currently show up as manual rep-check Yes/No questions.</li>
+    <li><strong>C02</strong> What state does the person signing live in right now? (Signing state)</li>
+  </ul>
+</section>
+
+<section id="firms">
+  <h2>Handling Firms (priority order)</h2>
+  <p><strong>Vertical on the card:</strong> Depo-Provera. This campaign is meningioma only.</p>
+  <ol>
+    <li><strong>Cornell &amp; Greene + CBW/SV</strong></li>
+    <li><strong>Monsour Law</strong></li>
+    <li><strong>Matthews &amp; Associates</strong></li>
+  </ol>
+  <div class="callout warn">The uploaded onboarding kit does not include a Depo-Provera one-pager. The rules below come from the LeadClient intake criteria workbook (draft as of Dec 15, 2026). The live Screening Card is the source of truth. If the card and this page disagree, follow the card and ask Kyle.</div>
+</section>
+<section id="rules">
+  <h2>Screening questions and rules</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Q</th><th>Question</th><th>Rule</th></tr></thead>
+    <tbody>
+      <tr><td>C06</td><td>Do you currently have an attorney for this claim?</td><td><strong>Yes = DQ</strong> for every firm.</td></tr>
+      <tr><td>DP01</td><td>Form used (Injection / Oral)</td><td>Must be brand or generic medroxyprogesterone acetate. <strong>Oral = DQ</strong> for Cornell &amp; Greene and Monsour Law. Matthews &amp; Associates accepts oral.</td></tr>
+      <tr><td>DP02</td><td>First use on or after 1994?</td><td><strong>No = DQ</strong> for Cornell &amp; Greene.</td></tr>
+      <tr><td>DP03</td><td>Number of shots</td><td><strong>Cornell &amp; Greene:</strong> at least 4 consecutive shots in a 1-year span. The criteria sheet notes the DQ text says 2, so confirm on the card. <strong>Monsour Law:</strong> at least 4 shots before diagnosis. <strong>Matthews &amp; Associates:</strong> at least one shot or oral dose.</td></tr>
+      <tr><td>DP04</td><td>Meningioma type confirmed by MRI or CT</td><td>Qualifying types are intracranial, malignant, or non-malignant meningioma. <strong>Spinal meningioma or unsure = DQ.</strong></td></tr>
+      <tr><td>DP05</td><td>Diagnosis date and state where injections were received</td><td><strong>Cornell &amp; Greene:</strong> diagnosed within the last 15 years and in 2011 or later (month matters). Michigan injections: before 2/1/2024.</td></tr>
+      <tr><td>DP06</td><td>Head radiation or Neurofibromatosis Type 2 before diagnosis?</td><td><strong>Yes = DQ</strong> for Cornell &amp; Greene.</td></tr>
+      <tr><td>DP07</td><td>Prescribing healthcare provider and location</td><td><strong>None = DQ</strong> for Matthews &amp; Associates. Need the provider location for at least one prescriber.</td></tr>
+      <tr><td>DP08</td><td>State or federal felony record?</td><td><strong>Yes = DQ</strong> for Matthews &amp; Associates.</td></tr>
+    </tbody>
+  </table></div>
+  <h3>Instant disqualifiers (summary)</h3>
+  <p>Already has an attorney · spinal meningioma or unsure diagnosis · oral use (Cornell and Monsour) · first use before 1994 (Cornell) · too few shots for the firm still in play · Cornell diagnosis outside the date window · head radiation or NF2 before diagnosis (Cornell) · no prescriber location (Matthews) · state or federal felony (Matthews).</p>
+  <p>The standard signer roles apply. A guardian must sign for a minor. Store DOB and SSN only in the sensitive fields.</p>
+</section>
+<section id="packets">
+  <h2>Retainer packets</h2>
+  <p>The onboarding kit does not list Depo-Provera retainer template IDs. Use the packet the Screening Card preview selects for the Handling Firm, signer role, and Signing state. If the preview shows “No retainer docs,” stop and ask Kyle. Always check the firm name on the preview before sending.</p>
+</section>
+
+  </article>
+</main>
+<footer><div class="wrap">LeadClient · Utah Intake Team · Rep-facing guide. Follow the Intake Screening Card on the live call.</div></footer>
+<script src="../../docs/assets/docs.js"></script>
+</body>
+</html>

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Intake Playbook · LeadClient Inside Sales</title>
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" href="../../favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;900&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../../docs/assets/docs.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <img src="../../logo.png" alt="LeadClient">
+    <div class="header-actions">
+      <a class="back" href="../../index.html">← Back to Sales Hub</a>
+      <button class="print-btn no-print" type="button" data-print>Print</button>
+      <button class="theme-toggle no-print" type="button" data-theme-toggle>Dark mode</button>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <span class="pill mono">Playbook · HTML guide</span>
+    <h1>LeadClient Intake Playbook</h1>
+    <p>Week 1 reference for Inside Sales intake reps. Reach every new Potential Client fast, qualify accurately, and deliver clean, QC-passed signed cases to the Handling Firm.</p>
+    <nav class="toc no-print" aria-label="On this page"><a href="#terms">Terminology</a><a href="#pipeline">Pipeline</a><a href="#scorecard">Scorecard</a><a href="#talk">Talk track</a><a href="#signers">Signers</a><a href="#sms">Follow-up texts</a><a href="#compliance">Compliance</a></nav>
+  </section>
+  <article>
+    
+<section id="terms">
+  <h2>1. Terminology and mission</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Say this</th><th>Never say</th><th>Meaning</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Potential Client (PC)</strong></td><td>“consumer”, “lead” (when talking about the person)</td><td>The person who reached out to LeadClient, or the injured person on whose behalf someone calls.</td></tr>
+      <tr><td><strong>Handling Firm</strong></td><td>“partner law firm”, “the lawyers”</td><td>The law firm that takes a signed case from LeadClient.</td></tr>
+      <tr><td><strong>Signer</strong></td><td>—</td><td>The person who signs the retainer: the PC, a guardian, or an executor.</td></tr>
+      <tr><td><strong>Retainer packet</strong></td><td>—</td><td>The retainer agreement plus HIPAA authorization, sent through Adobe Acrobat Sign.</td></tr>
+    </tbody>
+  </table></div>
+  <p><strong>Intake mission:</strong> Reach every new PC fast, miss zero replies, qualify accurately, and deliver clean, QC-passed signed cases to the Handling Firm.</p>
+</section>
+
+<section id="pipeline">
+  <h2>2. Intake pipeline: all 11 stages</h2>
+  <p>Move the deal every time the PC’s status changes, and log the call outcome on every call.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>#</th><th>Stage</th><th>Move the deal here when…</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td><strong>New</strong></td><td>A new PC arrives. HubSpot creates the Intake deal automatically. Nobody has tried to reach them yet.</td></tr>
+      <tr><td>2</td><td><strong>Attempted</strong></td><td>You’ve called or texted at least once and haven’t reached the PC yet.</td></tr>
+      <tr><td>3</td><td><strong>Contacted</strong></td><td>You reached the PC and started a real conversation (screening begun).</td></tr>
+      <tr><td>4</td><td><strong>Docs Out</strong></td><td>The retainer packet was sent through Adobe Acrobat Sign. A live send moves the deal here automatically, but check that it did.</td></tr>
+      <tr><td>5</td><td><strong>Needs Review</strong></td><td>The Screening Card shows <strong>Needs review</strong> (for example, a deceased Social Media Harm PC goes to Mariah for review). The retainer stays locked until review clears.</td></tr>
+      <tr><td>6</td><td><strong>Qualified</strong></td><td>The Screening Card shows <strong>Qualifies for (firm)</strong> and you clicked <strong>Set handling firm and move to Qualified</strong>.</td></tr>
+      <tr><td>7</td><td><strong>Retained</strong></td><td>The PC signed and returned the retainer. The Adobe Sign completion step moves the deal here automatically.</td></tr>
+      <tr><td>8</td><td><strong>QC</strong></td><td>The signed packet is being checked for completeness and accuracy before it goes to the Handling Firm.</td></tr>
+      <tr><td>9</td><td><strong>Delivered</strong></td><td>The signed case passed QC and was delivered to the Handling Firm.</td></tr>
+      <tr><td>10</td><td><strong>Not reached</strong></td><td>The follow-up cadence ended without ever reaching the PC. Always set a Lost reason.</td></tr>
+      <tr><td>11</td><td><strong>Disqualified</strong></td><td>The Screening Card shows every Handling Firm dropped out. Click <strong>Disqualified</strong> so the Lost reason is saved. In HubSpot, Disqualified means the PC failed the card’s criteria.</td></tr>
+    </tbody>
+  </table></div>
+  <div class="callout"><strong>Stage order note:</strong> In the HubSpot Intake pipeline, the order is New → Attempted → Contacted → <strong>Qualified</strong> → <strong>Docs Out</strong> → Retained → QC → Delivered. Needs Review sits between Contacted and Qualified. Needs Review happens instead of Qualified, and Docs Out only happens after Qualified.</div>
+</section>
+
+<section id="scorecard">
+  <h2>3. Rep scorecard: the 5 metrics</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Metric</th><th>What it measures</th><th>Daily habits that help</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Speed-to-lead</strong></td><td>Time from a new PC arriving to the first call or text</td><td>Work new PCs before anything else. Call within minutes of arrival (the Day 1 call task targets within 5 minutes). Keep your phone, headset, and HubSpot open and ready.</td></tr>
+      <tr><td><strong>Contact rate</strong></td><td>Share of new PCs who reach Contacted</td><td>Make every scheduled attempt, vary the time of day, and follow a missed call with the approved text. Log every outcome.</td></tr>
+      <tr><td><strong>Docs Out to Retained close rate</strong></td><td>Share of sent retainers that get signed, especially on the same call</td><td>Close on the call. Stay on the phone and walk the PC through signing live instead of hanging up and hoping.</td></tr>
+      <tr><td><strong>QC pass rate</strong></td><td>Share of signed cases that pass QC</td><td>Answer every Screening Card question and click <strong>Save and next</strong>. Confirm signer role and Signing state before sending. Check names, initials, DOB, SSN, and address on the signed packet.</td></tr>
+      <tr><td><strong>Net QC-passed signed cases per week</strong></td><td>Signed cases that passed QC, your weekly output number</td><td>All of the above together. A signed case that fails QC doesn’t count.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="talk">
+  <h2>4. One-call-close talk track</h2>
+  <p>The goal is to qualify the PC and get the retainer signed <strong>on the same call</strong>.</p>
+  <h3>A. First-15-second opener</h3>
+  <div class="quote">“Hey, is this [first name]? Hey [first name], it’s [your name] with LeadClient. You reached out to us about [campaign / your inquiry], so I’m just following up to help with the next step. Do you have a couple minutes for a few quick questions?”</div>
+  <ul>
+    <li>Use their name, smile, and slow down.</li>
+    <li>If it’s a bad time: “No worries at all. When’s better, later today or tomorrow?” Then set the callback.</li>
+    <li>Do not use pressure openers, and never mention money, settlements, or case value.</li>
+    <li>On voicemail, don’t mention the specific injury, diagnosis, or abuse. Someone else might hear it.</li>
+  </ul>
+  <h3>B. Screening as a conversation</h3>
+  <ul>
+    <li>Open the <strong>Intake Screening Card</strong> and go one question at a time. Click <strong>Save and next</strong> after every question.</li>
+    <li>Ask in your own words, listen, and acknowledge what they say (“Got it, thanks for sharing that”) before moving on.</li>
+    <li><strong>Rep checks</strong> (tagged “Rep check – don’t read these aloud”) are for you. Answer them from what the PC told you or from the record. Don’t read them word for word.</li>
+    <li>The card’s wording switches to “they/their” when the caller isn’t the injured person.</li>
+    <li>Let the card pick the Handling Firm. If two or more firms qualify, the card offers the highest-priority firm and lists <strong>Other qualifying firms</strong>. Only override it if Kyle tells you to.</li>
+    <li>If the card shows <strong>Needs review</strong>, don’t send a retainer. Flag it and tell Kyle.</li>
+  </ul>
+  <h3>C. Asking for Date of Birth and SSN</h3>
+  <div class="quote">“Okay, last couple things. I’ll need the date of birth and Social Security number. The Handling Firm uses them to confirm identity and make sure there isn’t a duplicate claim. It’s totally normal to ask, and it’s kept secure.”</div>
+  <ul>
+    <li>If they hesitate: “I get it, it’s personal. It’s only used to verify the claim, and it goes into a protected field.” If they still won’t, note it and ask Kyle. Don’t push.</li>
+    <li><strong>Save them ONLY in the sensitive fields</strong> on the contact: <strong>DOB (sensitive)</strong> (<span class="mono-inline">date_of_birth_sensitive</span>) and <strong>SSN (sensitive)</strong> (<span class="mono-inline">ssn_sensitive</span>).</li>
+    <li>Never type DOB or SSN into notes, the screening answers, texts, or email.</li>
+  </ul>
+  <h3>D. Staying on the phone to sign live</h3>
+  <ol>
+    <li>When the card shows <strong>Qualifies for (firm)</strong>, click <strong>Set handling firm and move to Qualified</strong>.</li>
+    <li>At the bottom of the card, click <strong>Send retainer → Preview retainer packet</strong>. Check the signer role (Living, Guardian, or Executor), the Signing state, the Handling Firm name on the packet, the signer’s email and mobile phone, and the address used to prefill the PDF.</li>
+    <li>Send it. Adobe Acrobat Sign emails the packet and also texts the signing link. The deal should move to <strong>Docs Out</strong>.</li>
+    <li><strong>Stay on the phone:</strong> “I’m sending it to your email right now. Let me know when it pops up.”</li>
+    <li>Walk them through it: open the link → check the prefilled name, DOB, SSN, and address → add initials where asked → draw the signature → finish.</li>
+    <li>Confirm it’s done before hanging up: “Looks like it went through, thank you! You’ll get a copy by email.”</li>
+    <li>After signing, the integration files the signed Retainer and HIPAA PDFs and moves the deal to <strong>Retained</strong>.</li>
+  </ol>
+  <p>If they can’t sign right then, set a specific callback time and use the Docs Out chase texts below.</p>
+</section>
+
+<section id="signers">
+  <h2>5. Signer roles cheat sheet</h2>
+  <p>The card’s <strong>Signing type</strong> (C04) decides the packet: Living, Guardian, or Executor / Deceased. If Signing type is blank, the card falls back to <strong>Caller relationship</strong> (C03: Self, Parent / guardian, POA, Executor). If the two disagree, the preview shows a warning, so fix it before sending.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Signer role</th><th>Who signs</th><th>Verify before sending</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Living</strong></td><td>The PC signs for themselves</td><td>The caller is the injured person. Caller relationship = Self.</td></tr>
+      <tr><td><strong>Guardian</strong></td><td>A parent, guardian, or POA signs for an injured minor or dependent</td><td>Caller relationship = Parent / guardian or POA. Get the legal rep’s first and last name and the <strong>Legal rep relationship to injured party</strong>. A guardian must sign for a minor.</td></tr>
+      <tr><td><strong>Executor</strong></td><td>An executor or estate representative signs for a PC who has passed away</td><td>Caller relationship = Executor. Get the legal rep’s name and relationship. On Social Media Harm, deceased cases go to <strong>Mariah for review</strong> and need a death certificate.</td></tr>
+    </tbody>
+  </table></div>
+  <p>Required for every packet: injured party first and last name, signer email, signer mobile phone, signer mailing address (“Client address for PDF prefill”), and Signing state. DOB and SSN (sensitive) are required too, unless the library row says SSN isn’t needed.</p>
+</section>
+
+<section id="sms">
+  <h2>6. Approved follow-up SMS templates</h2>
+  <p>Send texts from the <strong>Twilio SMS and Workflows card (Pepperwire)</strong> on the contact record, and check the delivery status. Only text PCs who agreed to be texted. Keep each text short, say it’s from LeadClient, and never include DOB, SSN, or details about the injury or abuse.</p>
+  <div class="callout warn"><strong>Confirm with Kyle:</strong> These are drafts for his review. There were no approved Docs Out text templates on file when this playbook was written.</div>
+  <h3>Unreached PCs</h3>
+  <p><strong>Attempt 1 / Day 1</strong></p>
+  <div class="quote">Hi [first name], it’s [your name] with LeadClient following up on your inquiry. I’d love to set up a quick call. Is now a good time? Reply STOP to opt out.</div>
+  <p><strong>Day 2</strong></p>
+  <div class="quote">Hi [first name], [your name] from LeadClient again. I tried calling earlier about your inquiry. When’s a good time for a quick call? Just reply here.</div>
+  <p><strong>Day 3</strong></p>
+  <div class="quote">Hi [first name], just checking in from LeadClient about your inquiry. Reply here or call us at [intake number] whenever it’s convenient. Reply STOP to opt out.</div>
+  <h3>Docs Out: same-day / live chase</h3>
+  <div class="quote">Hi [first name], it’s [your name] with LeadClient. I just sent your documents to [email]. Want to knock it out together real quick? I’m happy to walk you through it.</div>
+  <h3>Docs Out: next-day nudge</h3>
+  <div class="quote">Hi [first name], [your name] from LeadClient. Just a reminder that your documents are waiting in your email at [email]. If you have any trouble opening or signing them, reply here and I’ll help. Reply STOP to opt out.</div>
+  <p>Rules for every text: no legal advice, no promises about outcomes or money, no pressure, and honor STOP right away.</p>
+</section>
+
+<section id="compliance">
+  <h2>7. Compliance rules (non-negotiable)</h2>
+  <ol>
+    <li><strong>No legal advice.</strong> Don’t tell a PC whether they have a case, what it’s worth, or how long it will take. Never promise a payout or settlement amount. If they ask, say: “That’s a great question for the Handling Firm’s attorneys. My job is to gather the details and get you connected.”</li>
+    <li><strong>Honor STOP and every opt-out right away (TCPA).</strong> If a PC says STOP, “don’t text me,” “take me off your list,” or anything similar, stop contacting them on that channel immediately and record it.</li>
+    <li><strong>Never pressure or coerce a PC.</strong> No scare tactics, no fake urgency, no pushing someone who says no or isn’t sure.</li>
+    <li><strong>Sensitive data:</strong> Store DOB and SSN <strong>only</strong> in <strong>DOB (sensitive)</strong> and <strong>SSN (sensitive)</strong>. Never put them in notes, screening answers, texts, or email.</li>
+    <li><strong>Privacy on voicemail and text:</strong> Don’t mention the specific injury, diagnosis, or abuse.</li>
+  </ol>
+</section>
+
+  </article>
+</main>
+<footer><div class="wrap">LeadClient · Utah Intake Team · Rep-facing guide. Follow the Intake Screening Card on the live call.</div></footer>
+<script src="../../docs/assets/docs.js"></script>
+</body>
+</html>
