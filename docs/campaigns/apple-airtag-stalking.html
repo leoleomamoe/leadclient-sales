@@ -8,14 +8,14 @@
 <link rel="icon" href="../../favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;900&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="../../docs/assets/docs.css">
+<link rel="stylesheet" href="../assets/docs.css">
 </head>
 <body>
 <header>
   <div class="wrap">
     <img src="../../logo.png" alt="LeadClient">
     <div class="header-actions">
-      <a class="back" href="../../index.html">← Back to Sales Hub</a>
+      <a class="back" href="../../index.html#campaigns">← Back to Sales Hub</a>
       <button class="print-btn no-print" type="button" data-print>Print</button>
       <button class="theme-toggle no-print" type="button" data-theme-toggle>Dark mode</button>
     </div>
@@ -23,60 +23,83 @@
 </header>
 <main class="wrap">
   <section class="hero">
-    <span class="pill mono">Campaign one-pager</span>
+    <span class="pill mono">Educational guide</span>
     <h1>Apple AirTag Stalking</h1>
-    <p>Screening rules and retainer packets for Apple AirTag stalking claims. Handling Firm: CBW / Aylstock.</p>
-    <nav class="toc no-print" aria-label="On this page"><a href="#firms">Firm</a><a href="#rules">Rules</a><a href="#packets">Packets</a></nav>
+    <p>What the claim is, who is generally eligible, the questions to talk through, common disqualifiers, and how to handle the call with care.</p>
+    <nav class="toc no-print" aria-label="On this page">
+      <a href="#claim">The claim</a>
+      <a href="#eligible">Eligibility</a>
+      <a href="#questions">Questions</a>
+      <a href="#dq">Disqualifiers</a>
+      <a href="#tips">Call tips</a>
+    </nav>
   </section>
   <article>
-    
-<section id="card">
-  <h2>How the card works</h2>
-  <p>The card reads the deal’s Vertical and asks one question at a time. After each answer it re-checks every Handling Firm’s rules. A firm whose DQ rule fires drops out. Questions only dropped firms needed disappear. When a firm has everything it needs, the card shows <strong>Qualifies for (firm)</strong>. If every firm drops out, it shows why and offers <strong>Disqualified</strong>. A review rule shows <strong>Needs review</strong>. The retainer is locked until the outcome is Qualified.</p>
-  <p><strong>Common opening questions:</strong></p>
-  <ul>
-    <li><strong>C03</strong> Who is on the phone relative to the injured party? (Self / Parent or guardian / POA / Executor)</li>
-    <li><strong>C04</strong> Are you signing for yourself, as a guardian, or for someone who has passed away? (Living / Guardian / Executor or Deceased)</li>
-    <li><strong>C01</strong> Date of birth: entered in <strong>DOB (sensitive)</strong>. Age rules currently show up as manual rep-check Yes/No questions.</li>
-    <li><strong>C02</strong> What state does the person signing live in right now? (Signing state)</li>
-  </ul>
-</section>
+    <div class="note"><strong>A note on eligibility.</strong> Some criteria can differ slightly from one review to the next. Where that matters, this guide says “generally” or “depending on the criteria.” The Screening Card in HubSpot applies the exact criteria on every call.</div>
 
-<section id="firms">
-  <h2>Handling Firm</h2>
-  <p><strong>CBW / Aylstock</strong> (packets: “CBW Law + Aylstock, Witkin, Kreis &amp; Overholtz”).</p>
-</section>
-<section id="rules">
-  <h2>Screening questions and rules</h2>
-  <div class="table-wrap"><table>
-    <thead><tr><th>Q</th><th>Question</th><th>Rule</th></tr></thead>
-    <tbody>
-      <tr><td>C06</td><td>Do you currently have an attorney for this claim?</td><td><strong>Yes = DQ</strong></td></tr>
-      <tr><td>T01</td><td>Were you tracked by an Apple AirTag?</td><td><strong>No (other brands) = DQ</strong></td></tr>
-      <tr><td>T02</td><td>Did you own the AirTag, or share an Apple account with the person tracking you?</td><td><strong>Yes = DQ</strong></td></tr>
-      <tr><td>T04</td><td>Did you file a police report?</td><td><strong>No = DQ</strong></td></tr>
-      <tr><td>T05</td><td>Do you have a criminal record?</td><td><strong>Yes = DQ</strong></td></tr>
-      <tr><td>T03</td><td>What harm did you experience because of the tracking?</td><td>Qualifying: physical attack, sexual assault or abuse, sex trafficking, verbal threats of physical harm, repeated stalking or harassment, emotional distress, property damage. <strong>None = DQ</strong></td></tr>
-      <tr><td>T06</td><td>What went wrong with the AirTag alert?</td><td>At least one required: notification delayed or never received; Android with no alert; alert but could not locate or chime; speaker disabled; alert dismissed and not recovered; owner remotely disabled it. <strong>None = DQ</strong></td></tr>
-    </tbody>
-  </table></div>
-  <p>The standard signer roles apply. There’s no AirTag-specific signer rule in the code.</p>
-</section>
-<section id="packets">
-  <h2>Retainer packets</h2>
-  <p>These are the <strong>15-page AI-disclosure versions</strong>, including a cover letter (retainer pp. 1–9, HIPAA pp. 10–15), except the National executor packet noted below.</p>
-  <ul>
-    <li>Living = AIRTAG-CBW-AYLSTOCK-LIVING</li>
-    <li>Guardian = AIRTAG-CBW-AYLSTOCK-GUARDIAN</li>
-    <li>Executor, <strong>Signing state FL</strong> = AIRTAG-CBW-AYLSTOCK-EXECUTOR-FL (15 pp.)</li>
-    <li>Executor, <strong>any other state</strong> = AIRTAG-CBW-AYLSTOCK-EXECUTOR-NATIONAL (14 pp., retainer pp. 1–8, HIPAA pp. 9–14)</li>
-  </ul>
-  <div class="callout warn">The executor packets are on-behalf packets whose signature block reads “Legal Guardian Printed Name / On behalf of Injured Party”. If an executor case comes up, check the preview and ask Kyle before sending.</div>
-</section>
+    <section id="claim">
+      <h2>What the claim is</h2>
+      <p>Apple AirTag Stalking claims are for people who were <strong>secretly tracked with an Apple AirTag</strong> that someone else placed on them, in their car, or in their belongings. The claims say AirTags didn’t do enough to warn people they were being followed, which let stalkers, abusive partners, or strangers track them. Potential Clients reach out because they were followed, threatened, attacked, harassed, or left living in fear after discovering an AirTag.</p>
+    </section>
 
+    <section id="eligible">
+      <h2>Who is eligible</h2>
+      <ul>
+        <li>The PC was tracked by an <strong>Apple AirTag</strong> (not another brand of tracker).</li>
+        <li>The PC <strong>did not own the AirTag</strong> and <strong>did not share an Apple account</strong> with the person tracking them.</li>
+        <li>The PC <strong>filed a police report</strong> about the tracking.</li>
+        <li>The tracking caused harm, such as a physical attack, sexual assault or abuse, sex trafficking, verbal threats of physical harm, repeated stalking or harassment, emotional distress, or property damage.</li>
+        <li><strong>Something went wrong with the AirTag alert:</strong> the notification was delayed or never came, they had an Android phone that got no alert, they got an alert but couldn’t locate the AirTag or make it chime, the speaker was disabled, the alert was dismissed and they couldn’t find it again, or the owner remotely disabled it.</li>
+        <li>The PC <strong>doesn’t have a criminal record</strong>.</li>
+        <li>The PC <strong>doesn’t already have an attorney</strong> for this claim.</li>
+        <li>If the person tracked was a minor, a parent or guardian signs for them.</li>
+      </ul>
+      <h3>Who can sign</h3>
+      <p>If the injured person is an adult, they usually sign for themselves. If the injured person is a minor, a parent or legal guardian signs for them. If the injured person has passed away, an executor or estate representative can sign on behalf of the estate.</p>
+    </section>
+
+    <section id="questions">
+      <h2>Key qualification questions</h2>
+      <ul>
+        <li><strong>Was it an Apple AirTag that tracked you?</strong> Only Apple AirTags qualify, so this quickly confirms the campaign.</li>
+        <li><strong>Did you own the AirTag, or share an Apple account with the person tracking you?</strong> The claim is about being tracked by someone else’s device without consent.</li>
+        <li><strong>Did you file a police report?</strong> A police report is required for this claim.</li>
+        <li><strong>What happened because of the tracking?</strong> Listen for the kinds of harm listed above, and let them share as much as they’re comfortable with.</li>
+        <li><strong>What happened with the AirTag alert on your phone?</strong> This shows whether the safety alert failed them.</li>
+        <li><strong>Do you have a criminal record?</strong> Ask politely and explain it’s a routine screening question.</li>
+        <li><strong>Do you already have an attorney for this?</strong> If yes, we can’t take the case.</li>
+      </ul>
+    </section>
+
+    <section id="dq">
+      <h2>Common disqualifiers</h2>
+      <ul>
+        <li>The PC already has an attorney for this claim.</li>
+        <li>The tracker was a brand other than Apple AirTag.</li>
+        <li>The PC owned the AirTag or shared an Apple account with the person tracking them.</li>
+        <li>No police report was filed.</li>
+        <li>The PC has a criminal record.</li>
+        <li>No qualifying harm from the tracking.</li>
+        <li>Nothing went wrong with the AirTag alert.</li>
+      </ul>
+    </section>
+
+    <section id="tips">
+      <h2>How to talk about it</h2>
+      <p><strong>Tone:</strong> Some callers may still be in an unsafe situation. Be calm, gentle, and discreet. If they say they’re in danger right now, encourage them to get somewhere safe and contact local emergency services. Don’t leave details about the situation in a voicemail or text.</p>
+      <p><strong>Say it simply:</strong></p>
+      <p class="quote">“These claims are for people who were secretly tracked with an Apple AirTag, where the alerts meant to warn them didn’t work the way they should have.”</p>
+      <h3>Common questions</h3>
+      <ul>
+        <li><strong>“I found a Tile tracker, not an AirTag. Does that count?”</strong> This claim is specifically about Apple AirTags, so other trackers don’t qualify. I’m sorry I can’t help more with this one.</li>
+        <li><strong>“I never went to the police. Can I still qualify?”</strong> A police report is required for this claim. If you haven’t filed one yet, you may want to consider it, and you’re welcome to reach back out.</li>
+        <li><strong>“It was my ex who put it on my car. Does that matter?”</strong> What matters is that it was an Apple AirTag you didn’t own, and that you didn’t share an Apple account with them. Let’s go through the questions together.</li>
+      </ul>
+      <div class="callout warn">Always follow the live Screening Card in HubSpot during your call for the final qualification check.</div>
+    </section>
   </article>
 </main>
-<footer><div class="wrap">LeadClient · Utah Intake Team · Rep-facing guide. Follow the Intake Screening Card on the live call.</div></footer>
-<script src="../../docs/assets/docs.js"></script>
+<footer><div class="wrap">LeadClient · Utah Intake Team · Rep-facing educational guide. Follow the Intake Screening Card on the live call.</div></footer>
+<script src="../assets/docs.js"></script>
 </body>
 </html>

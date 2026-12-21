@@ -8,14 +8,14 @@
 <link rel="icon" href="../../favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;900&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="../../docs/assets/docs.css">
+<link rel="stylesheet" href="../assets/docs.css">
 </head>
 <body>
 <header>
   <div class="wrap">
     <img src="../../logo.png" alt="LeadClient">
     <div class="header-actions">
-      <a class="back" href="../../index.html">← Back to Sales Hub</a>
+      <a class="back" href="../../index.html#campaigns">← Back to Sales Hub</a>
       <button class="print-btn no-print" type="button" data-print>Print</button>
       <button class="theme-toggle no-print" type="button" data-theme-toggle>Dark mode</button>
     </div>
@@ -23,63 +23,82 @@
 </header>
 <main class="wrap">
   <section class="hero">
-    <span class="pill mono">Campaign one-pager</span>
+    <span class="pill mono">Educational guide</span>
     <h1>Rideshare Driver</h1>
-    <p>Driver-claim screening for Uber and Lyft. Handling Firm: Peiffer Wolf (driver). Packets are Peiffer Wolf + CBW.</p>
-    <nav class="toc no-print" aria-label="On this page"><a href="#route">Route</a><a href="#rules">Rules</a><a href="#packets">Packets</a></nav>
+    <p>What the claim is, who is generally eligible, the questions to talk through, common disqualifiers, and how to handle the call with care.</p>
+    <nav class="toc no-print" aria-label="On this page">
+      <a href="#claim">The claim</a>
+      <a href="#eligible">Eligibility</a>
+      <a href="#questions">Questions</a>
+      <a href="#dq">Disqualifiers</a>
+      <a href="#tips">Call tips</a>
+    </nav>
   </section>
   <article>
-    
-<section id="card">
-  <h2>How the card works</h2>
-  <p>The card reads the deal’s Vertical and asks one question at a time. After each answer it re-checks every Handling Firm’s rules. A firm whose DQ rule fires drops out. Questions only dropped firms needed disappear. When a firm has everything it needs, the card shows <strong>Qualifies for (firm)</strong>. If every firm drops out, it shows why and offers <strong>Disqualified</strong>. A review rule shows <strong>Needs review</strong>. The retainer is locked until the outcome is Qualified.</p>
-  <p><strong>Common opening questions:</strong></p>
-  <ul>
-    <li><strong>C03</strong> Who is on the phone relative to the injured party? (Self / Parent or guardian / POA / Executor)</li>
-    <li><strong>C04</strong> Are you signing for yourself, as a guardian, or for someone who has passed away? (Living / Guardian / Executor or Deceased)</li>
-    <li><strong>C01</strong> Date of birth: entered in <strong>DOB (sensitive)</strong>. Age rules currently show up as manual rep-check Yes/No questions.</li>
-    <li><strong>C02</strong> What state does the person signing live in right now? (Signing state)</li>
-  </ul>
-</section>
+    <div class="note"><strong>A note on eligibility.</strong> Some criteria have slightly different cutoffs for proof, timing, and similar details. Where that matters, this guide says “generally” or “depending on the criteria.” The Screening Card in HubSpot applies the exact criteria on every call.</div>
 
-<section id="route">
-  <h2>When to use this campaign</h2>
-  <p><strong>Vertical on the card:</strong> Rideshare Driver. Use this one-pager when the Potential Client was the <strong>driver</strong>, not the passenger. Passenger claims stay on <a href="rideshare-assault.html">Rideshare Assault</a>.</p>
-  <p><strong>Handling Firm:</strong> Peiffer Wolf (driver). Retainer packets are “Peiffer Wolf + CBW”.</p>
-  <div class="callout">On the Rideshare Assault card, a driver answer can send the case to review and notes “sign to Peiffer CBW docs.” If the deal’s Vertical is Rideshare Driver, follow this page and the card for that vertical.</div>
-</section>
-<section id="rules">
-  <h2>Screening questions and rules</h2>
-  <div class="table-wrap"><table>
-    <thead><tr><th>Q</th><th>Question</th><th>Rule</th></tr></thead>
-    <tbody>
-      <tr><td>C06</td><td>Do you currently have an attorney for this claim?</td><td><strong>Yes = DQ</strong></td></tr>
-      <tr><td>RS01</td><td>Which platform was it?</td><td>Must be Uber or Lyft. Confirm on the card if that question is shown.</td></tr>
-      <tr><td>RD01</td><td>Proof of ride or incident for a driver</td><td><strong>Rape:</strong> take with whatever info exists. <strong>Other assaults:</strong> trip receipt or other proof (police report, report to Uber or Lyft, trip details email, messages to a friend at the time, audio or video, Ring footage, therapist or medical records). Locked out of the account is recorded, not treated as proof by itself.</td></tr>
-      <tr><td>RD02</td><td>Pick-up and drop-off locations; approximate date</td><td>Needed if there is no receipt, along with some other reporting.</td></tr>
-      <tr><td>RS03</td><td>Did the passenger have a weapon?</td><td><strong>Yes = DQ</strong></td></tr>
-      <tr><td>RS04</td><td>What type of assault happened?</td><td>Verbal only, attempted touching, or grazing = DQ. A thigh or inner thigh isn’t a sexual body part.</td></tr>
-      <tr><td>RS05</td><td>Did it happen in the car, just outside it, or in furtherance of an assault that started in or around the car?</td><td><strong>No = DQ</strong></td></tr>
-      <tr><td>RS08</td><td>When did the incident happen?</td><td>Must be within the statute of limitations. Claims need to be deliverable at least 90 days before the SOL.</td></tr>
-    </tbody>
-  </table></div>
-  <p>The standard signer roles apply. Let the card pick the outcome. If it shows Needs review, don’t send a retainer.</p>
-  <div class="callout warn">These driver rules come from the LeadClient intake criteria workbook and the retainer notes in the onboarding kit. The live Screening Card is the source of truth on the call. If the card and this page disagree, follow the card and ask Kyle.</div>
-</section>
-<section id="packets">
-  <h2>Retainer packets</h2>
-  <div class="table-wrap"><table>
-    <thead><tr><th>Handling Firm match</th><th>Living</th><th>Guardian</th><th>Executor</th></tr></thead>
-    <tbody>
-      <tr><td>Rideshare Driver: Peiffer Wolf (driver)</td><td>RIDESHARE-DRIVER-PW-CBW-LIVING (11 pp., Peiffer Wolf + CBW)</td><td>None in the library</td><td>None in the library</td></tr>
-    </tbody>
-  </table></div>
-  <p>When a role has no packet, the preview shows “No retainer docs in the library for this case.” Check the firm name on the preview before sending.</p>
-</section>
+    <section id="claim">
+      <h2>What the claim is</h2>
+      <p>Rideshare Driver claims are for <strong>Uber or Lyft drivers</strong> who were sexually or physically assaulted <strong>by a passenger</strong> while working. Like passenger claims, they look at whether the rideshare companies did enough to protect people using their platform. Drivers reach out because they were attacked while doing their job, often in their own car, and may have been left feeling unsafe, hurt, or unable to keep driving. Passengers have their own campaign, <a href="rideshare-assault.html">Rideshare Assault</a>.</p>
+    </section>
 
+    <section id="eligible">
+      <h2>Who is eligible</h2>
+      <ul>
+        <li>The PC was a <strong>driver</strong> for Uber or Lyft.</li>
+        <li>A <strong>passenger</strong> sexually or physically assaulted them. Qualifying assaults include rape or penetration, forced sexual contact, non-consensual touching or kissing of a sexual body part, indecent exposure, masturbation, kidnapping or being held with sexual or extreme physical threats, or a physical assault.</li>
+        <li>It happened <strong>in the car, just outside the car, or as part of an assault that started in or around the car</strong>.</li>
+        <li>There’s <strong>some proof of the ride or incident</strong>. For rape, the claim can move forward with whatever information the driver has. For other assaults, proof can be the trip receipt, a trip details email, a police report, a report to Uber or Lyft, messages sent to a friend at the time, audio or video, doorbell camera footage, therapist or medical records, or being locked out of their account.</li>
+        <li>If there’s no receipt, the driver can share <strong>the pick-up and drop-off locations and about what date it happened</strong>.</li>
+        <li>The incident is <strong>within the legal time limit</strong> for the state, with enough time left for the case to be reviewed.</li>
+        <li>The PC <strong>doesn’t already have an attorney</strong> for this claim.</li>
+      </ul>
+      <h3>Who can sign</h3>
+      <p>If the injured person is an adult, they usually sign for themselves. If the injured person is a minor, a parent or legal guardian signs for them. If the injured person has passed away, an executor or estate representative can sign on behalf of the estate.</p>
+    </section>
+
+    <section id="questions">
+      <h2>Key qualification questions</h2>
+      <ul>
+        <li><strong>Were you driving for Uber or Lyft when this happened?</strong> This confirms it’s a driver claim, not a passenger claim.</li>
+        <li><strong>Can you tell me what happened?</strong> Let the driver describe it in their own words while you listen for the type of assault and where it happened.</li>
+        <li><strong>Did the passenger have a weapon?</strong> If yes, the claim doesn’t qualify.</li>
+        <li><strong>Did it happen in the car, just outside it, or right after the ride?</strong> The incident needs to be tied to the trip.</li>
+        <li><strong>What proof do you have of the ride or what happened?</strong> Reassure them that many kinds of proof can help, not just a receipt.</li>
+        <li><strong>If there’s no receipt: where were the pick-up and drop-off, and about when was it?</strong> These details help confirm the trip.</li>
+        <li><strong>When did it happen, and in what state?</strong> This tells us whether it’s within the legal time limit.</li>
+        <li><strong>Do you already have an attorney for this?</strong> If yes, we can’t take the case.</li>
+      </ul>
+    </section>
+
+    <section id="dq">
+      <h2>Common disqualifiers</h2>
+      <ul>
+        <li>The PC already has an attorney for this claim.</li>
+        <li>The passenger had a weapon.</li>
+        <li>The incident was verbal only, an attempted touch, or a graze, or the touching was only on the thigh or inner thigh.</li>
+        <li>It didn’t happen in or around the car, and wasn’t part of an assault that started there.</li>
+        <li>For assaults other than rape: no receipt and no other proof of the ride or incident.</li>
+        <li>The incident is outside the legal time limit, or too close to it.</li>
+      </ul>
+    </section>
+
+    <section id="tips">
+      <h2>How to talk about it</h2>
+      <p><strong>Tone:</strong> Drivers may feel embarrassed, especially male drivers, or may worry they won’t be believed. Remind them that what happened to them matters and that drivers have these claims too. Keep your tone calm and respectful, and let them set the pace.</p>
+      <p><strong>Say it simply:</strong></p>
+      <p class="quote">“These claims are for Uber and Lyft drivers who were assaulted by a passenger. They look at whether the rideshare company did enough to keep drivers safe.”</p>
+      <h3>Common questions</h3>
+      <ul>
+        <li><strong>“I don’t have the receipt anymore. Is that a problem?”</strong> Not necessarily. Other proof can help, like a trip email, a police report, messages you sent someone, or video. If you remember the pick-up, drop-off, and rough date, that helps too.</li>
+        <li><strong>“I was raped, but I don’t have any proof.”</strong> I’m so sorry that happened to you. For rape, we can still move forward with the information you have.</li>
+        <li><strong>“Can I still drive for them if I do this?”</strong> I can’t give legal advice, but the legal team can answer questions like that when they review your case.</li>
+      </ul>
+      <div class="callout warn">Always follow the live Screening Card in HubSpot during your call for the final qualification check.</div>
+    </section>
   </article>
 </main>
-<footer><div class="wrap">LeadClient · Utah Intake Team · Rep-facing guide. Follow the Intake Screening Card on the live call.</div></footer>
-<script src="../../docs/assets/docs.js"></script>
+<footer><div class="wrap">LeadClient · Utah Intake Team · Rep-facing educational guide. Follow the Intake Screening Card on the live call.</div></footer>
+<script src="../assets/docs.js"></script>
 </body>
 </html>

@@ -8,14 +8,14 @@
 <link rel="icon" href="../../favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;900&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="../../docs/assets/docs.css">
+<link rel="stylesheet" href="../assets/docs.css">
 </head>
 <body>
 <header>
   <div class="wrap">
     <img src="../../logo.png" alt="LeadClient">
     <div class="header-actions">
-      <a class="back" href="../../index.html">← Back to Sales Hub</a>
+      <a class="back" href="../../index.html#campaigns">← Back to Sales Hub</a>
       <button class="print-btn no-print" type="button" data-print>Print</button>
       <button class="theme-toggle no-print" type="button" data-theme-toggle>Dark mode</button>
     </div>
@@ -23,63 +23,82 @@
 </header>
 <main class="wrap">
   <section class="hero">
-    <span class="pill mono">Campaign one-pager</span>
+    <span class="pill mono">Educational guide</span>
     <h1>Depo-Provera</h1>
-    <p>Meningioma screening for Depo-Provera (medroxyprogesterone acetate). Let the card apply each Handling Firm’s rules.</p>
-    <nav class="toc no-print" aria-label="On this page"><a href="#firms">Firms</a><a href="#rules">Rules</a><a href="#packets">Packets</a></nav>
+    <p>What the claim is, who is generally eligible, the questions to talk through, common disqualifiers, and how to handle the call with care.</p>
+    <nav class="toc no-print" aria-label="On this page">
+      <a href="#claim">The claim</a>
+      <a href="#eligible">Eligibility</a>
+      <a href="#questions">Questions</a>
+      <a href="#dq">Disqualifiers</a>
+      <a href="#tips">Call tips</a>
+    </nav>
   </section>
   <article>
-    
-<section id="card">
-  <h2>How the card works</h2>
-  <p>The card reads the deal’s Vertical and asks one question at a time. After each answer it re-checks every Handling Firm’s rules. A firm whose DQ rule fires drops out. Questions only dropped firms needed disappear. When a firm has everything it needs, the card shows <strong>Qualifies for (firm)</strong>. If every firm drops out, it shows why and offers <strong>Disqualified</strong>. A review rule shows <strong>Needs review</strong>. The retainer is locked until the outcome is Qualified.</p>
-  <p><strong>Common opening questions:</strong></p>
-  <ul>
-    <li><strong>C03</strong> Who is on the phone relative to the injured party? (Self / Parent or guardian / POA / Executor)</li>
-    <li><strong>C04</strong> Are you signing for yourself, as a guardian, or for someone who has passed away? (Living / Guardian / Executor or Deceased)</li>
-    <li><strong>C01</strong> Date of birth: entered in <strong>DOB (sensitive)</strong>. Age rules currently show up as manual rep-check Yes/No questions.</li>
-    <li><strong>C02</strong> What state does the person signing live in right now? (Signing state)</li>
-  </ul>
-</section>
+    <div class="note"><strong>A note on eligibility.</strong> Some criteria have slightly different cutoffs for the number of shots, the form used, and the diagnosis window. Where that matters, this guide says “generally” or “depending on the criteria.” The Screening Card in HubSpot applies the exact criteria on every call.</div>
 
-<section id="firms">
-  <h2>Handling Firms (priority order)</h2>
-  <p><strong>Vertical on the card:</strong> Depo-Provera. This campaign is meningioma only.</p>
-  <ol>
-    <li><strong>Cornell &amp; Greene + CBW/SV</strong></li>
-    <li><strong>Monsour Law</strong></li>
-    <li><strong>Matthews &amp; Associates</strong></li>
-  </ol>
-  <div class="callout warn">The uploaded onboarding kit does not include a Depo-Provera one-pager. The rules below come from the LeadClient intake criteria workbook (draft as of Dec 15, 2026). The live Screening Card is the source of truth. If the card and this page disagree, follow the card and ask Kyle.</div>
-</section>
-<section id="rules">
-  <h2>Screening questions and rules</h2>
-  <div class="table-wrap"><table>
-    <thead><tr><th>Q</th><th>Question</th><th>Rule</th></tr></thead>
-    <tbody>
-      <tr><td>C06</td><td>Do you currently have an attorney for this claim?</td><td><strong>Yes = DQ</strong> for every firm.</td></tr>
-      <tr><td>DP01</td><td>Form used (Injection / Oral)</td><td>Must be brand or generic medroxyprogesterone acetate. <strong>Oral = DQ</strong> for Cornell &amp; Greene and Monsour Law. Matthews &amp; Associates accepts oral.</td></tr>
-      <tr><td>DP02</td><td>First use on or after 1994?</td><td><strong>No = DQ</strong> for Cornell &amp; Greene.</td></tr>
-      <tr><td>DP03</td><td>Number of shots</td><td><strong>Cornell &amp; Greene:</strong> at least 4 consecutive shots in a 1-year span. The criteria sheet notes the DQ text says 2, so confirm on the card. <strong>Monsour Law:</strong> at least 4 shots before diagnosis. <strong>Matthews &amp; Associates:</strong> at least one shot or oral dose.</td></tr>
-      <tr><td>DP04</td><td>Meningioma type confirmed by MRI or CT</td><td>Qualifying types are intracranial, malignant, or non-malignant meningioma. <strong>Spinal meningioma or unsure = DQ.</strong></td></tr>
-      <tr><td>DP05</td><td>Diagnosis date and state where injections were received</td><td><strong>Cornell &amp; Greene:</strong> diagnosed within the last 15 years and in 2011 or later (month matters). Michigan injections: before 2/1/2024.</td></tr>
-      <tr><td>DP06</td><td>Head radiation or Neurofibromatosis Type 2 before diagnosis?</td><td><strong>Yes = DQ</strong> for Cornell &amp; Greene.</td></tr>
-      <tr><td>DP07</td><td>Prescribing healthcare provider and location</td><td><strong>None = DQ</strong> for Matthews &amp; Associates. Need the provider location for at least one prescriber.</td></tr>
-      <tr><td>DP08</td><td>State or federal felony record?</td><td><strong>Yes = DQ</strong> for Matthews &amp; Associates.</td></tr>
-    </tbody>
-  </table></div>
-  <h3>Instant disqualifiers (summary)</h3>
-  <p>Already has an attorney · spinal meningioma or unsure diagnosis · oral use (Cornell and Monsour) · first use before 1994 (Cornell) · too few shots for the firm still in play · Cornell diagnosis outside the date window · head radiation or NF2 before diagnosis (Cornell) · no prescriber location (Matthews) · state or federal felony (Matthews).</p>
-  <p>The standard signer roles apply. A guardian must sign for a minor. Store DOB and SSN only in the sensitive fields.</p>
-</section>
-<section id="packets">
-  <h2>Retainer packets</h2>
-  <p>The onboarding kit does not list Depo-Provera retainer template IDs. Use the packet the Screening Card preview selects for the Handling Firm, signer role, and Signing state. If the preview shows “No retainer docs,” stop and ask Kyle. Always check the firm name on the preview before sending.</p>
-</section>
+    <section id="claim">
+      <h2>What the claim is</h2>
+      <p>Depo-Provera is a birth control shot (also available as a generic called medroxyprogesterone acetate) given about every three months. Depo-Provera claims say that long-term use is linked to <strong>meningioma</strong>, a type of tumor that grows in the lining around the brain or, less often, the spinal cord, and that users weren’t adequately warned about this risk. Potential Clients reach out after being diagnosed with a meningioma, sometimes after surgery, headaches, vision changes, or other symptoms, and want to know whether their birth control played a role.</p>
+    </section>
 
+    <section id="eligible">
+      <h2>Who is eligible</h2>
+      <ul>
+        <li>The PC used <strong>Depo-Provera or generic medroxyprogesterone acetate</strong>, usually as the <strong>injection</strong>. Some criteria also accept the oral form.</li>
+        <li>They received <strong>enough doses</strong>. Depending on the criteria, that’s at least one shot, at least 4 shots before the diagnosis, or at least 4 shots in a row within a one-year span.</li>
+        <li>They were <strong>diagnosed with a meningioma confirmed by MRI or CT</strong>, such as an intracranial (brain) meningioma, whether malignant or non-malignant.</li>
+        <li>Depending on the criteria, the diagnosis was <strong>within the last 15 years and in 2011 or later</strong>.</li>
+        <li>Depending on the criteria, they <strong>first used it in 1994 or later</strong>.</li>
+        <li>The PC <strong>doesn’t already have an attorney</strong> for this claim.</li>
+        <li>If the person diagnosed has passed away, an executor or estate representative can sign for the estate.</li>
+      </ul>
+      <h3>Who can sign</h3>
+      <p>If the injured person is an adult, they usually sign for themselves. If the injured person is a minor, a parent or legal guardian signs for them. If the injured person has passed away, an executor or estate representative can sign on behalf of the estate.</p>
+    </section>
+
+    <section id="questions">
+      <h2>Key qualification questions</h2>
+      <ul>
+        <li><strong>Did you use the Depo-Provera shot, the pill form, or both?</strong> The form used matters for eligibility.</li>
+        <li><strong>About how many shots did you get, and over what time period?</strong> The number of doses helps show how much exposure there was.</li>
+        <li><strong>When did you first start using it?</strong> Some criteria look at whether use began in 1994 or later.</li>
+        <li><strong>Were you diagnosed with a meningioma, and was it confirmed by an MRI or CT scan? What type was it?</strong> The diagnosis is the heart of the claim, and the type matters.</li>
+        <li><strong>When were you diagnosed, and in what state did you get the shots?</strong> The diagnosis date and location affect eligibility.</li>
+        <li><strong>Before the diagnosis, did you ever have radiation to your head, or were you diagnosed with Neurofibromatosis Type 2?</strong> These can be other causes of meningioma.</li>
+        <li><strong>Who prescribed it, and where is that provider located?</strong> This helps document the prescription.</li>
+        <li><strong>Do you already have an attorney for this claim?</strong> If yes, we can’t take the case.</li>
+      </ul>
+    </section>
+
+    <section id="dq">
+      <h2>Common disqualifiers</h2>
+      <ul>
+        <li>The PC already has an attorney for this claim.</li>
+        <li>The meningioma was in the <strong>spine</strong>, or the PC is <strong>unsure</strong> whether they had a meningioma or what type it was.</li>
+        <li>No meningioma diagnosis confirmed by MRI or CT.</li>
+        <li>Only the oral form was used (depending on the criteria).</li>
+        <li>Too few shots, depending on the criteria.</li>
+        <li>Depending on the criteria: first use before 1994, a diagnosis more than 15 years ago or before 2011, head radiation or Neurofibromatosis Type 2 before the diagnosis, no known prescribing provider, or a state or federal felony record.</li>
+      </ul>
+    </section>
+
+    <section id="tips">
+      <h2>How to talk about it</h2>
+      <p><strong>Tone:</strong> Many PCs are dealing with a brain tumor diagnosis, surgery, or worry about their health, and some calls come from family members of someone who passed away. Be warm, patient, and respectful. If they’re unsure about the type of tumor, don’t push; note what they know and follow the Screening Card.</p>
+      <p><strong>Say it simply:</strong></p>
+      <p class="quote">“These claims look at whether long-term use of the Depo-Provera birth control shot is linked to meningioma, a tumor in the lining around the brain, and whether users were properly warned about that risk.”</p>
+      <h3>Common questions</h3>
+      <ul>
+        <li><strong>“I took the generic version. Does that count?”</strong> Yes, generic medroxyprogesterone acetate counts.</li>
+        <li><strong>“I had a meningioma but I’m not sure what type.”</strong> That’s okay. Do you remember if your doctor said it was in the brain or the spine? Your medical records can confirm it later.</li>
+        <li><strong>“I’m not sure when I was diagnosed.”</strong> That’s okay. Even a rough month or year helps, and the medical records can confirm the exact date later.</li>
+      </ul>
+      <div class="callout warn">Always follow the live Screening Card in HubSpot during your call for the final qualification check.</div>
+    </section>
   </article>
 </main>
-<footer><div class="wrap">LeadClient · Utah Intake Team · Rep-facing guide. Follow the Intake Screening Card on the live call.</div></footer>
-<script src="../../docs/assets/docs.js"></script>
+<footer><div class="wrap">LeadClient · Utah Intake Team · Rep-facing educational guide. Follow the Intake Screening Card on the live call.</div></footer>
+<script src="../assets/docs.js"></script>
 </body>
 </html>
